@@ -121,6 +121,8 @@ h2{font-weight:900}
 .civic-art{display:grid;place-items:center;min-width:0;padding:24px;border-radius:26px;background:#1f3864}
 .civic-art img{width:min(100%,320px);height:auto;display:block}
 .civic-election-link{font-weight:800}
+.civic-social{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;margin:-12px 0 12px;font-size:1rem}
+.civic-social a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
 .civic-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .civic-cards article{padding:24px;border:1px solid #d4dfe8;background:var(--cream);border-radius:16px}
 .civic-cards p{margin-bottom:0}
@@ -156,6 +158,7 @@ h2{font-weight:900}
 <section class="hero"><div class="wrap hero-grid"><div>
 <h1 data-t="civicTitle">Get involved in local life in Sitges</h1><p class="lede" data-t="civicIntro">United for Sitges is an independent civic initiative for everyone who lives here. Follow local issues, meet your neighbours and share what matters to you.</p>
 <div class="actions"><a href="https://chat.whatsapp.com/GgnqjM61goU9cQhOYdmTPS" class="btn btn-main" data-t="joinWhatsApp">Join the WhatsApp community</a><a href="#issues" class="btn" data-t="issuesNav">Local issues</a></div>
+<p class="civic-social"><span data-t="followSocial">Follow us on</span> <a href="https://www.facebook.com/profile.php?id=61596354068506">Facebook</a> <span aria-hidden="true">·</span> <a href="https://www.instagram.com/unitedforsitges/">Instagram</a></p>
 <a href="#dates" class="civic-election-link" data-t="electionsNav">Elections 2027</a>
 </div><div class="civic-art"><img src="/logo-bilingual.webp" width="320" height="320" alt="United for Sitges · Units per Sitges"></div></div></section>
 <section class="section alt" id="issues"><div class="wrap">
@@ -235,7 +238,8 @@ const CIVIC_COPY = {
     "aboutNav": "About",
     "neighboursTitle": "Meet your neighbours",
     "neighboursText": "Follow updates in Announcements, discuss local issues in General and get to know other members in Introduce Yourself.",
-    "forumLink": "Visit the web forum"
+    "forumLink": "Visit the web forum",
+    "followSocial": "Follow us on"
   },
   "es": {
     "civicTitle": "Participa en la vida local de Sitges",
@@ -251,7 +255,8 @@ const CIVIC_COPY = {
     "aboutNav": "Quiénes somos",
     "neighboursTitle": "Conoce a tus vecinos",
     "neighboursText": "Consulta las novedades en Avisos, conversa sobre temas locales en General y conoce a otros miembros en Preséntate.",
-    "forumLink": "Visita el foro web"
+    "forumLink": "Visita el foro web",
+    "followSocial": "Síguenos en"
   },
   "ca": {
     "civicTitle": "Participa en la vida local de Sitges",
@@ -267,7 +272,8 @@ const CIVIC_COPY = {
     "aboutNav": "Qui som",
     "neighboursTitle": "Coneix el teu veïnat",
     "neighboursText": "Consulta les novetats a Avisos, parla de temes locals a General i coneix altres membres a Presenta’t.",
-    "forumLink": "Visita el fòrum web"
+    "forumLink": "Visita el fòrum web",
+    "followSocial": "Segueix-nos a"
   },
   "it": {
     "civicTitle": "Partecipa alla vita locale di Sitges",
@@ -283,7 +289,8 @@ const CIVIC_COPY = {
     "aboutNav": "Chi siamo",
     "neighboursTitle": "Conosci i tuoi vicini",
     "neighboursText": "Segui gli aggiornamenti in Announcements, discuti dei temi locali in General e conosci gli altri membri in Introduce Yourself.",
-    "forumLink": "Visita il forum web"
+    "forumLink": "Visita il forum web",
+    "followSocial": "Seguici su"
   },
   "fr": {
     "civicTitle": "Participez à la vie locale à Sitges",
@@ -299,7 +306,8 @@ const CIVIC_COPY = {
     "aboutNav": "À propos",
     "neighboursTitle": "Rencontrez vos voisins",
     "neighboursText": "Suivez les nouvelles dans Announcements, discutez des sujets locaux dans General et faites connaissance dans Introduce Yourself.",
-    "forumLink": "Visiter le forum web"
+    "forumLink": "Visiter le forum web",
+    "followSocial": "Suivez-nous sur"
   },
   "de": {
     "civicTitle": "Gestalten Sie das Leben in Sitges mit",
@@ -315,7 +323,8 @@ const CIVIC_COPY = {
     "aboutNav": "Über uns",
     "neighboursTitle": "Lernen Sie Ihre Nachbarn kennen",
     "neighboursText": "Lesen Sie Neuigkeiten in Announcements, diskutieren Sie in General und lernen Sie andere Mitglieder in Introduce Yourself kennen.",
-    "forumLink": "Zum Webforum"
+    "forumLink": "Zum Webforum",
+    "followSocial": "Folgen Sie uns auf"
   },
   "nl": {
     "civicTitle": "Doe mee met het lokale leven in Sitges",
@@ -331,7 +340,8 @@ const CIVIC_COPY = {
     "aboutNav": "Over ons",
     "neighboursTitle": "Leer je buren kennen",
     "neighboursText": "Volg het nieuws in Announcements, bespreek lokale onderwerpen in General en leer andere leden kennen in Introduce Yourself.",
-    "forumLink": "Bezoek het webforum"
+    "forumLink": "Bezoek het webforum",
+    "followSocial": "Volg ons op"
   }
 };
 for (const [code, copy] of Object.entries(CIVIC_COPY)) Object.assign(MESSAGES[code], copy);

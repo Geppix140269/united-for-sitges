@@ -138,6 +138,7 @@ h2{font-weight:900}
 <header class="header"><div class="wrap header-inner">
 <a class="brand" href="#top" aria-label="United for Sitges · Units per Sitges"><span class="mark" aria-hidden="true"><img src="/favicon.svg" alt="" width="58" height="58"></span><span><span class="brand-name">United for Sitges<br>Units per Sitges</span><small class="brand-sub" data-t="home">Independent civic information</small></span></a>
 <nav class="menu" aria-label="Sections">
+<a href="/observatory/" data-t="observatoryNav" data-en-href="/observatory/" data-ca-href="/observatory/ca/">Observatory</a>
 <a href="#issues" data-t="issuesNav">Local issues</a>
 <a href="#community" data-t="communityNav">Community</a>
 <a href="#elections" data-t="electionsNav">Elections 2027</a>
@@ -146,6 +147,7 @@ h2{font-weight:900}
 <details class="mobile-menu">
   <summary><span aria-hidden="true">☰</span> Menu</summary>
   <nav class="mini-nav" aria-label="Sections">
+<a href="/observatory/" data-t="observatoryNav" data-en-href="/observatory/" data-ca-href="/observatory/ca/">Observatory</a>
 <a href="#issues" data-t="issuesNav">Local issues</a>
 <a href="#community" data-t="communityNav">Community</a>
 <a href="#elections" data-t="electionsNav">Elections 2027</a>
@@ -161,6 +163,12 @@ h2{font-weight:900}
 <p class="civic-social"><span data-t="followSocial">Follow us on</span> <a href="https://www.facebook.com/profile.php?id=61596354068506">Facebook</a></p>
 <a href="#dates" class="civic-election-link" data-t="electionsNav">Elections 2027</a>
 </div><div class="civic-art"><img src="/logo-bilingual.webp" width="320" height="320" alt="United for Sitges · Units per Sitges"></div></div></section>
+<section class="section alt" id="observatory"><div class="wrap">
+<p class="eyebrow" data-t="observatoryEyebrow">Independent local explainers</p>
+<h2 data-t="observatoryTitle">Sitges Observatory</h2>
+<p class="section-lede" data-t="observatoryIntro">Local decisions, everyday life and questions worth following. Read our sourced articles in English and Catalan.</p>
+<div class="civic-cards"><article><span class="small-note" data-t="observatoryDate">3 December 2026 · Young people &amp; local services</span><h3><a href="/observatory/youth-plan-2026-2029/" data-t="observatoryYouthTitle" data-en-href="/observatory/youth-plan-2026-2029/" data-ca-href="/observatory/ca/pla-joventut-2026-2029/">What will Sitges’ youth plan mean in practice?</a></h3><p data-t="observatoryYouthText">What the plan includes, what remains to be established, and the practical questions we can follow together.</p><a class="btn" href="/observatory/youth-plan-2026-2029/" data-t="observatoryRead" data-en-href="/observatory/youth-plan-2026-2029/" data-ca-href="/observatory/ca/pla-joventut-2026-2029/">Read the article →</a></article><article><span class="small-note" data-t="observatoryTourismDate">3 December 2026 · Tourism &amp; everyday life</span><h3><a href="/observatory/tourism-that-works-for-sitges/" data-t="observatoryTourismTitle" data-en-href="/observatory/tourism-that-works-for-sitges/" data-ca-href="/observatory/ca/turisme-que-funcioni-per-a-sitges/">What would a successful tourism model look like for Sitges?</a></h3><p data-t="observatoryTourismText">Local livelihoods, public services and everyday life belong in the same conversation.</p><a class="btn" href="/observatory/tourism-that-works-for-sitges/" data-t="observatoryRead" data-en-href="/observatory/tourism-that-works-for-sitges/" data-ca-href="/observatory/ca/turisme-que-funcioni-per-a-sitges/">Read the article →</a></article></div><p style="margin-top:24px"><a href="/observatory/" data-t="observatoryAll" data-en-href="/observatory/" data-ca-href="/observatory/ca/">Explore the Observatory →</a></p>
+</div></section>
 <section class="section alt" id="issues"><div class="wrap">
 <h2 data-t="issuesNav">Local issues</h2><p class="section-lede" data-t="issuesIntro">Two topics we’d like to explore with residents.</p>
 <div class="civic-cards"><article><h3 data-t="communicationTitle">Clearer information from the Town Hall</h3><p data-t="communicationText">Where do you look for council notices and local service updates? Which information is hard to find or understand in the language you use?</p></article><article><h3 data-t="safetyTitle">Community safety</h3><p data-t="safetyText">Where can residents find official updates on local safety measures and raise questions about them?</p></article></div>
@@ -345,6 +353,13 @@ const CIVIC_COPY = {
   }
 };
 for (const [code, copy] of Object.entries(CIVIC_COPY)) Object.assign(MESSAGES[code], copy);
+const OBSERVATORY_COPY = {
+ en: {observatoryNav:"Observatory",observatoryEyebrow:"Independent local explainers",observatoryTitle:"Sitges Observatory",observatoryIntro:"Local decisions, everyday life and questions worth following. Read our sourced articles in English and Catalan.",observatoryDate:"3 December 2026 · Young people & local services",observatoryYouthTitle:"What will Sitges’ youth plan mean in practice?",observatoryYouthText:"What the plan includes, what remains to be established, and the practical questions we can follow together.",observatoryRead:"Read the article →",observatoryMethodTitle:"Facts, perspectives and open questions",observatoryMethodText:"We distinguish documented facts from attributed views and analysis, and apply the same evidence standards to every political group.",observatoryAll:"Explore the Observatory →"},
+ ca: {observatoryNav:"Observatori",observatoryEyebrow:"Informació local independent",observatoryTitle:"Observatori de Sitges",observatoryIntro:"Decisions locals, vida quotidiana i preguntes que val la pena seguir. Llegeix els articles amb fonts en anglès i català.",observatoryDate:"3 de desembre de 2026 · Joventut i serveis locals",observatoryYouthTitle:"Què canviarà amb el pla de joventut de Sitges?",observatoryYouthText:"Què inclou el pla, què falta concretar i quines preguntes pràctiques podem seguir plegats.",observatoryRead:"Llegeix l’article →",observatoryMethodTitle:"Fets, perspectives i preguntes obertes",observatoryMethodText:"Distingim els fets documentats de les opinions atribuïdes i de l’anàlisi, i apliquem els mateixos criteris de verificació a tots els grups polítics.",observatoryAll:"Explora l’Observatori →"}
+};
+Object.assign(OBSERVATORY_COPY.en, {observatoryTourismDate:"3 December 2026 · Tourism & everyday life",observatoryTourismTitle:"What would a successful tourism model look like for Sitges?",observatoryTourismText:"Local livelihoods, public services and everyday life belong in the same conversation."});
+Object.assign(OBSERVATORY_COPY.ca, {observatoryTourismDate:"3 de desembre de 2026 · Turisme i vida quotidiana",observatoryTourismTitle:"Com seria un model turístic d’èxit per a Sitges?",observatoryTourismText:"L’economia local, els serveis públics i la vida quotidiana formen part de la mateixa conversa."});
+for (const [code, copy] of Object.entries(OBSERVATORY_COPY)) Object.assign(MESSAGES[code], copy);
 function applyLang(code){
   lang = MESSAGES[code] ? code : "en";
   const dict = MESSAGES[lang];
@@ -355,6 +370,7 @@ function applyLang(code){
   document.querySelector('[data-number="population-foreign"]').textContent = new Intl.NumberFormat(numberLocale,{style:"percent",minimumFractionDigits:2,maximumFractionDigits:2}).format(0.3121);
   document.querySelector('[data-number="population-growth"]').textContent = new Intl.NumberFormat(numberLocale,{style:"percent",minimumFractionDigits:1,maximumFractionDigits:1}).format(0.906);
   document.getElementById("language").value = lang;
+  document.querySelectorAll("a[data-en-href][data-ca-href]").forEach(node => {node.href = lang === "ca" ? node.dataset.caHref : node.dataset.enHref;});
   const sel=document.getElementById("citizenship").value;
   const result=document.getElementById("result");
   result.textContent = dict[keys[sel] || "resultDefault"] || MESSAGES.en[keys[sel] || "resultDefault"];

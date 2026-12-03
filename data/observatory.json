@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "articles": [
+    {
+      "id": "youth-plan-2026-2029",
+      "status": "published",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "facebook_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0vByW2Ws7ePZY4u1euSLZrS2FLDV5YaAGXc4WbVu8oH6tbMVah6s7w2jSU5UPNkwDl&id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Ajuntament de Sitges · Joventut",
+          "date": "2026-12-01",
+          "title": "Sitges reforça el seu compromís amb el jovent amb el Pla Local de Joventut",
+          "url": "https://www.sitges.cat/serveis/joventut/actualitat/noticies/sitges-reforca-el-seu-compromis-amb-el-jovent-amb-el-pla-local-de-joventut"
+        }
+      ],
+      "en": {
+        "slug": "youth-plan-2026-2029",
+        "title": "What will Sitges’ youth plan mean in practice?",
+        "summary": "Housing advice, guidance, wellbeing and participation: what is planned, what remains to be established, and the questions we can follow together.",
+        "category": "Young people & local services",
+        "image": "/observatory/assets/youth-plan-en.webp",
+        "image_alt": "United for Sitges illustration of young adults by the sea, with the headline Sitges Youth Plan 2026–2029: 27 actions. What changes in practice?",
+        "sections": [
+          {
+            "label": "Documented facts",
+            "title": "A plan approved in November",
+            "paragraphs": [
+              "The Town Council’s update of 1 December reports approval of the Local Youth Plan for 2026–2029 at the November council meeting. Its 27 actions cover support with housing and independence, work and study guidance, emotional wellbeing, and participation.",
+              "The update sets out six-monthly monitoring and an annual evaluation. It also identifies funding as a next step. Approval of the plan does not establish that every proposed service is already available."
+            ]
+          },
+          {
+            "label": "Attributed position",
+            "title": "The Council’s stated aim",
+            "paragraphs": [
+              "Youth councillor David Martínez presents the plan as a shared strategy across services. That is the Council’s stated ambition; its results will need to be assessed as delivery progresses."
+            ]
+          },
+          {
+            "label": "Our analysis",
+            "title": "What would make a difference in everyday life?",
+            "paragraphs": [
+              "For a young resident, a plan becomes useful when it leads to a service they can find, understand and use. A long list of actions tells us less than clear information about who can apply, where to go, when support starts and what happens afterwards.",
+              "Young people have different circumstances. Someone looking for their first job may need a different route from someone studying, seeking housing advice or trying to find emotional support. Families, educators and youth organisations can help identify gaps without assuming that one experience represents everyone."
+            ]
+          },
+          {
+            "label": "Questions to follow",
+            "title": "From commitments to practical information",
+            "bullets": [
+              "Which actions have funding, delivery dates and a named service responsible?",
+              "Where will eligibility, opening hours and application information be published?",
+              "How can young residents take part in monitoring the plan?",
+              "Which results will be reported, and how will feedback lead to changes?"
+            ],
+            "paragraphs": [
+              "These are questions for the plan’s implementation, not findings of failure or endorsements of a political party. We will apply the same evidence standards to the Council and to proposals from every political group."
+            ]
+          },
+          {
+            "label": "Join the conversation",
+            "title": "What support is hardest to find or access?",
+            "paragraphs": [
+              "If you are a young resident, a parent, an educator or work with young people, your experience can help make this discussion more concrete."
+            ]
+          }
+        ]
+      },
+      "ca": {
+        "slug": "pla-joventut-2026-2029",
+        "title": "Què canviarà amb el pla de joventut de Sitges?",
+        "summary": "Habitatge, orientació, benestar i participació: què es preveu, què falta concretar i quines preguntes podem seguir plegats.",
+        "category": "Joventut i serveis locals",
+        "image": "/observatory/assets/youth-plan-ca.webp",
+        "image_alt": "Il·lustració d’Units per Sitges amb joves vora el mar i el text Pla Local de Joventut 2026–2029: 27 actuacions. Què canvia a la pràctica?",
+        "sections": [
+          {
+            "label": "Fets documentats",
+            "title": "Un pla aprovat al novembre",
+            "paragraphs": [
+              "La informació municipal de l’1 de desembre recull l’aprovació del Pla Local de Joventut 2026–2029 al Ple de novembre. Les 27 actuacions inclouen suport en habitatge i emancipació, orientació laboral i educativa, benestar emocional i participació.",
+              "La informació preveu un seguiment semestral i una avaluació anual. També assenyala el finançament com un pas següent. L’aprovació del pla no acredita que tots els serveis previstos ja estiguin disponibles."
+            ]
+          },
+          {
+            "label": "Posició atribuïda",
+            "title": "L’objectiu que expressa l’Ajuntament",
+            "paragraphs": [
+              "El regidor de Joventut, David Martínez, presenta el pla com una estratègia compartida entre serveis. Aquesta és l’ambició expressada per l’Ajuntament; els resultats s’hauran d’avaluar a mesura que es desplegui."
+            ]
+          },
+          {
+            "label": "La nostra anàlisi",
+            "title": "Què pot marcar la diferència en la vida quotidiana?",
+            "paragraphs": [
+              "Per a una persona jove, un pla és útil quan es tradueix en un servei que pot trobar, entendre i utilitzar. Una llista llarga d’actuacions diu menys que una informació clara sobre qui hi pot accedir, on cal anar, quan comença el suport i què passa després.",
+              "Les circumstàncies del jovent són diverses. Qui busca la primera feina pot necessitar un recorregut diferent de qui estudia, cerca assessorament en habitatge o necessita suport emocional. Les famílies, els docents i les entitats juvenils poden ajudar a identificar mancances sense donar per fet que una experiència representa tothom."
+            ]
+          },
+          {
+            "label": "Preguntes de seguiment",
+            "title": "Dels compromisos a la informació pràctica",
+            "bullets": [
+              "Quines actuacions tenen finançament, calendari i un servei responsable?",
+              "On es publicaran els requisits, els horaris i la informació per accedir-hi?",
+              "Com pot participar el jovent en el seguiment del pla?",
+              "Quins resultats es faran públics i com serviran les aportacions per introduir canvis?"
+            ],
+            "paragraphs": [
+              "Són preguntes sobre el desplegament del pla, no conclusions sobre un fracàs ni suports a cap partit. Aplicarem els mateixos criteris de verificació a l’Ajuntament i a les propostes de tots els grups polítics."
+            ]
+          },
+          {
+            "label": "Participa en la conversa",
+            "title": "Quin suport costa més trobar o obtenir?",
+            "paragraphs": [
+              "Si ets jove, familiar, docent o treballes amb el jovent, la teva experiència pot ajudar a concretar el debat."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tourism-model-sitges",
+      "status": "published",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-02",
+          "title": "Sitges celebra la VII Nit del Turisme fent balanç del 2026 i encarant els reptes del 2027",
+          "url": "https://www.sitges.cat/actualitat/noticies/sitges-celebra-la-vii-nit-del-turisme-fent-balanc-del-2026-i-encarant-els-reptes-del-2027"
+        },
+        {
+          "publisher": "Ràdio Maricel · redacció",
+          "date": "2026-12-02",
+          "title": "El Gremi demana un pacte pel turisme per la propera legislatura",
+          "url": "https://www.radiomaricel.cat/el-gremi-demana-un-pacte-pel-turisme-per-la-propera-legislatura-escolteu-els-parlaments-de-la-vii-nit-del-turisme/"
+        }
+      ],
+      "en": {
+        "slug": "tourism-that-works-for-sitges",
+        "title": "What would a successful tourism model look like for Sitges?",
+        "summary": "Local livelihoods, public services and everyday life belong in the same conversation. A look at the latest discussion and the practical questions it raises.",
+        "category": "Tourism & everyday life",
+        "image": "/observatory/assets/tourism-en-ca.webp",
+        "image_alt": "United for Sitges bilingual editorial illustration of people sharing a seafront street with cafés, asking what success in tourism would look like.",
+        "sections": [
+          {
+            "label": "Documented context",
+            "title": "A discussion about the years ahead",
+            "paragraphs": [
+              "The Council reports that the Gremi d’Hostaleria held its seventh tourism gathering at the Meliá Sitges on 1 December. The municipal account and Ràdio Maricel’s report were published on 2 December."
+            ]
+          },
+          {
+            "label": "Attributed positions",
+            "title": "Different concerns within the same discussion",
+            "paragraphs": [
+              "Ràdio Maricel reports that Gremi president Oskar Stöber called for a long-term tourism pact. Mayor Aurora Carbonell discussed balance between tourism and residents, alongside differences in how local business sectors are performing.",
+              "These are attributed positions. The reports do not establish that a pact has been adopted, a new budget approved or a particular measure implemented."
+            ]
+          },
+          {
+            "label": "Our analysis",
+            "title": "What could this mean in practice?",
+            "paragraphs": [
+              "Tourism can be discussed through the choices it involves: the work it supports, the services it requires and how people experience the town. Residents, workers, businesses and visitors often have overlapping interests. The same person can belong to several of those groups.",
+              "A proposal for continuity across political terms raises a useful question about accountability: how would residents and different political groups help shape the objectives, and how would the results be assessed? That question does not presume support for, or opposition to, a pact."
+            ],
+            "bullets": [
+              "Local livelihoods: look beyond visitor totals to the quality and continuity of work and the experience of different kinds of businesses.",
+              "Public services: make the costs and responsibilities for cleaning, mobility and shared spaces understandable alongside any benefits.",
+              "Everyday life: gather experiences across neighbourhoods and seasons rather than assuming one view represents everyone.",
+              "Climate resilience: explain how any proposed changes to coastal services or events would be funded, measured and communicated."
+            ]
+          },
+          {
+            "label": "Questions to follow",
+            "title": "A shared framework for comparing proposals",
+            "bullets": [
+              "Who would be involved in developing an eventual pact, and how could residents contribute?",
+              "Which objectives, budgets and indicators would be public?",
+              "How would proposals address both economic activity and the quality of everyday life?",
+              "How would the Council explain results, trade-offs and changes of direction?"
+            ],
+            "paragraphs": [
+              "These are our questions, not evidence that these arrangements exist or are missing. We will apply the same criteria to proposals from every political group and welcome different answers backed by evidence."
+            ]
+          },
+          {
+            "label": "Join the conversation",
+            "title": "What would a good result look like to you?",
+            "paragraphs": [
+              "Which practical change would improve life in Sitges while supporting a healthy local economy? Tell us what you have experienced and what information would help the discussion. Different priorities and experiences can help us ask better questions together."
+            ]
+          }
+        ]
+      },
+      "ca": {
+        "slug": "turisme-que-funcioni-per-a-sitges",
+        "title": "Com seria un model turístic d’èxit per a Sitges?",
+        "summary": "L’economia local, els serveis públics i la vida quotidiana formen part de la mateixa conversa. Una mirada al debat recent i a les preguntes pràctiques que planteja.",
+        "category": "Turisme i vida quotidiana",
+        "image": "/observatory/assets/tourism-en-ca.webp",
+        "image_alt": "Il·lustració editorial bilingüe d’Units per Sitges amb persones en un carrer vora el mar amb cafeteries, que pregunta què seria un bon resultat en turisme.",
+        "sections": [
+          {
+            "label": "Context documentat",
+            "title": "Un debat sobre els anys vinents",
+            "paragraphs": [
+              "L’Ajuntament informa que el Gremi d’Hostaleria va celebrar la setena Nit del Turisme a l’hotel Meliá Sitges l’1 de desembre. La informació municipal i la de Ràdio Maricel es van publicar el 2 de desembre."
+            ]
+          },
+          {
+            "label": "Posicions atribuïdes",
+            "title": "Preocupacions diverses dins d’una mateixa conversa",
+            "paragraphs": [
+              "Ràdio Maricel recull que el president del Gremi, Oskar Stöber, va demanar un pacte turístic a llarg termini. L’alcaldessa Aurora Carbonell va parlar de l’equilibri entre turisme i residents i de les diferències en l’evolució dels sectors econòmics locals.",
+              "Són posicions atribuïdes. Els textos no acrediten que s’hagi adoptat un pacte, aprovat un pressupost nou o executat una mesura concreta."
+            ]
+          },
+          {
+            "label": "La nostra anàlisi",
+            "title": "Quines implicacions pràctiques podria tenir?",
+            "paragraphs": [
+              "Podem parlar de turisme a partir de les decisions que comporta: la feina que sosté, els serveis que necessita i com es viu el poble. Els interessos de residents, treballadors, empreses i visitants sovint coincideixen. Una mateixa persona pot formar part de diversos d’aquests grups.",
+              "Una proposta de continuïtat entre mandats planteja una pregunta útil sobre la rendició de comptes: com contribuirien els residents i els diferents grups polítics a definir els objectius i com s’avaluarien els resultats? Fer aquesta pregunta no pressuposa estar a favor ni en contra d’un pacte."
+            ],
+            "bullets": [
+              "Economia local: mirar més enllà del nombre de visitants i tenir en compte la qualitat i la continuïtat de la feina i l’experiència dels diferents negocis.",
+              "Serveis públics: fer comprensibles els costos i les responsabilitats de la neteja, la mobilitat i els espais compartits, al costat dels possibles beneficis.",
+              "Vida quotidiana: recollir experiències de barris i estacions diferents, sense donar per fet que una sola opinió representa tothom.",
+              "Adaptació climàtica: explicar com es finançarien, s’avaluarien i es comunicarien els possibles canvis en serveis del litoral o esdeveniments."
+            ]
+          },
+          {
+            "label": "Preguntes de seguiment",
+            "title": "Criteris compartits per comparar propostes",
+            "bullets": [
+              "Qui participaria en l’elaboració d’un eventual pacte i com hi podrien contribuir els residents?",
+              "Quins objectius, pressupostos i indicadors serien públics?",
+              "Com atendrien les propostes tant l’activitat econòmica com la qualitat de la vida quotidiana?",
+              "Com explicaria l’Ajuntament els resultats, els equilibris entre prioritats i els canvis de rumb?"
+            ],
+            "paragraphs": [
+              "Són preguntes nostres, no proves que aquests mecanismes existeixin o faltin. Aplicarem els mateixos criteris a les propostes de tots els grups polítics i acollirem respostes diverses fonamentades en dades."
+            ]
+          },
+          {
+            "label": "Participa en la conversa",
+            "title": "Què seria un bon resultat per a tu?",
+            "paragraphs": [
+              "Quin canvi pràctic milloraria la vida a Sitges i alhora afavoriria una economia local saludable? Explica’ns la teva experiència i quina informació ajudaria al debat. Les prioritats i les experiències diverses ens poden ajudar a formular preguntes millors plegats."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

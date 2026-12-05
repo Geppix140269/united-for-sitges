@@ -260,6 +260,145 @@
           }
         ]
       }
+    },
+    {
+      "id": "sitges-update-2026-12-05",
+      "status": "published",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-04",
+          "title": "Obres al Pont dels Ocells",
+          "url": "https://www.sitges.cat/actualitat/noticies/adif-completara-les-obres-del-pont-dels-ocells-entre-el-10-i-el-18-de-desembre"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-03",
+          "title": "Lloguer social a la Plana",
+          "url": "https://seu.sitges.cat/documentPublic/download/4500"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-04",
+          "title": "Rectificació dels ajuts extraescolars",
+          "url": "https://seu.sitges.cat/documentPublic/download/4504"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-04",
+          "title": "Trenet de Nadal gratuït",
+          "url": "https://www.sitges.cat/actualitat/noticies/el-trenet-de-nadal-comenca-avui-a-recorrer-els-carrers-de-sitges"
+        },
+        {
+          "publisher": "Ajuntament de Sitges · Agenda (checked / consultada)",
+          "date": "2026-12-05",
+          "title": "Dia dels Drets Humans al Miramar",
+          "url": "https://www.sitges.cat/serveis/drets-socials-ciutadania-i-igualtat/actualitat/agenda/acte-per-la-pau-el-planeta-i-els-drets-humans"
+        }
+      ],
+      "en": {
+        "slug": "sitges-update-2026-12-05",
+        "title": "Sitges Observatory | 5 December",
+        "summary": "Five local updates on transport, housing, grants and what’s on.",
+        "category": "Local updates",
+        "image": "/observatory/assets/sitges-update-2026-12-05.webp",
+        "image_alt": "Sitges Observatory | 5 December",
+        "sections": [
+          {
+            "title": "Pont dels Ocells works",
+            "label": "Why it matters to you",
+            "paragraphs": [
+              "ADIF plans works and parking restrictions for 10–18 December. Carrer de Sant Honorat is scheduled to close to vehicles in both directions from 15–18 December.",
+              "Plan your route. The diverted town bus stops at Camí dels Capellans, opposite the health centre."
+            ]
+          },
+          {
+            "title": "Social rentals in La Plana",
+            "label": "Why it matters to you",
+            "paragraphs": [
+              "The initial rules cover five rentals for people aged 65 or over. Two other homes are reserved for the municipal social inclusion fund.",
+              "Check the effective date of your entry in the protected housing register if you may qualify. The initial rules specify 31 December 2026. Allocations await final publication."
+            ]
+          },
+          {
+            "title": "Corrected after-school grant notice",
+            "label": "Why it matters to you",
+            "paragraphs": [
+              "The council republished the notice on 4 December after correcting an error.",
+              "If you applied for help with after-school activities, check the corrected notice. It gives ten days for objections. Confirm the exact deadline with the council."
+            ]
+          },
+          {
+            "title": "Free Christmas train",
+            "label": "Why it matters to you",
+            "paragraphs": [
+              "The train runs from La Fragata on 5 and 6 December, 17:00–21:00, according to the council programme.",
+              "It’s a free weekend outing for families and visitors."
+            ]
+          },
+          {
+            "title": "Human Rights Day at Miramar",
+            "label": "Why it matters to you",
+            "paragraphs": [
+              "Sitges Solidari and Drets Civils Sitges have scheduled an event with 12 local organisations on 10 December, 18:30–19:30, at the Miramar auditorium.",
+              "Meet local groups and find out how to get involved."
+            ]
+          }
+        ]
+      },
+      "ca": {
+        "slug": "actualitat-sitges-2026-12-05",
+        "title": "Observatori de Sitges | 5 de desembre",
+        "summary": "Cinc novetats sobre mobilitat, habitatge, ajuts i activitats.",
+        "category": "Actualitat local",
+        "image": "/observatory/assets/sitges-update-2026-12-05.webp",
+        "image_alt": "Observatori de Sitges | 5 de desembre",
+        "sections": [
+          {
+            "title": "Obres al Pont dels Ocells",
+            "label": "Per què t’importa",
+            "paragraphs": [
+              "Adif preveu obres i restriccions d’aparcament del 10 al 18 de desembre. Es preveu tallar el carrer de Sant Honorat al trànsit en tots dos sentits del 15 al 18.",
+              "Planifica el trajecte. El bus urbà desviat para al Camí dels Capellans, davant del CAP."
+            ]
+          },
+          {
+            "title": "Lloguer social a la Plana",
+            "label": "Per què t’importa",
+            "paragraphs": [
+              "Les bases inicials preveuen cinc pisos per a persones de 65 anys o més i dos de reservats al fons municipal d’inclusió.",
+              "Si hi pots optar, consulta la data d’efecte de la inscripció al registre d’HPO. Les bases inicials indiquen el 31 de desembre de 2026. L’adjudicació està pendent de publicació definitiva."
+            ]
+          },
+          {
+            "title": "Rectificació dels ajuts extraescolars",
+            "label": "Per què t’importa",
+            "paragraphs": [
+              "L’Ajuntament va tornar a publicar l’avís el 4 de desembre després de corregir un error.",
+              "Si vas demanar un ajut, consulta l’avís corregit. Preveu deu dies per presentar al·legacions. Confirma la data límit amb l’Ajuntament."
+            ]
+          },
+          {
+            "title": "Trenet de Nadal gratuït",
+            "label": "Per què t’importa",
+            "paragraphs": [
+              "Segons el programa municipal, el trenet surt de la Fragata els dies 5 i 6 de desembre, de 17 a 21 h.",
+              "Tens una activitat gratuïta de cap de setmana amb família o visites."
+            ]
+          },
+          {
+            "title": "Dia dels Drets Humans al Miramar",
+            "label": "Per què t’importa",
+            "paragraphs": [
+              "Sitges Solidari i Drets Civils Sitges anuncien un acte amb 12 entitats locals el 10 de desembre, de 18.30 a 19.30 h, a l’auditori del Miramar.",
+              "Pots conèixer entitats locals i descobrir com participar-hi."
+            ]
+          }
+        ]
+      }
     }
   ]
 }

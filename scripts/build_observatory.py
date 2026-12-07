@@ -36,6 +36,20 @@ COPY = {
         "privacy": "Privacitat", "no_posts": "Encara no s’ha publicat cap article."
     }
 }
+# Optional per-article languages: rendered only for articles that include them, with no listing page of their own.
+EXTRA = {
+    "es": {
+        "name": "Observatorio de Sitges", "home": "Inicio", "community": "Comunidad",
+        "elections": "Elecciones 2027", "skip": "Ir al contenido",
+        "published": "Publicado", "updated": "Última comprobación", "by": "Equipo editorial de United for Sitges",
+        "sources": "Fuentes", "contents": "En este artículo", "illustration": "Ilustración · United for Sitges",
+        "discuss": "Coméntalo en Facebook", "follow": "Sigue a United for Sitges en Facebook", "back": "← Todos los artículos del Observatorio",
+        "correction": "¿Tienes una corrección o una fuente que no hemos tenido en cuenta? Escribe a", "footer": "Información cívica independiente para todas las personas que viven en Sitges. Sin vinculación con el Ayuntamiento ni con ningún partido político.",
+        "privacy": "Privacidad"
+    }
+}
+LABELS = {"en": "English", "ca": "Català", "es": "Castellano"}
+LOCALES = {"en": "en_GB", "ca": "ca_ES", "es": "es_ES"}
 
 
 def esc(value):
@@ -47,21 +61,39 @@ def listing_path(lang):
 
 
 def article_path(article, lang):
-    return listing_path(lang) + article[lang]["slug"] + "/"
+    base = "/observatory/es/" if lang == "es" else listing_path(lang)
+    return base + article[lang]["slug"] + "/"
+
+
+def article_langs(article):
+    return list(COPY) + [code for code in EXTRA if code in article]
+
+
+def render_item(item):
+    """A paragraph string, or a chart figure whose SVG file is inlined so it uses the page fonts."""
+    if isinstance(item, str):
+        return f'<p>{esc(item)}</p>'
+    svg = (ROOT/item["figure"].lstrip("/")).read_text(encoding="utf-8")
+    assert svg.startswith("<svg") and "<script" not in svg
+    return f'<figure class="chart">{svg}<figcaption>{esc(item["caption"])}</figcaption></figure>'
 
 
 def date_label(value, lang):
     parsed = dt.date.fromisoformat(value)
+    if lang == "es":
+        months = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+        return f"{parsed.day} de {months[parsed.month-1]} de {parsed.year}"
     months = ("January February March April May June July August September October November December".split()
               if lang == "en" else "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split())
     return f"{parsed.day} {months[parsed.month-1]} {parsed.year}" if lang == "en" else f"{parsed.day} de {months[parsed.month-1]} de {parsed.year}"
 
 
 def render_page(lang, title, description, body, paths, image=None, article=None):
-    c = COPY[lang]
+    c = COPY.get(lang) or EXTRA[lang]
     alternate = "".join(f'<link rel="alternate" hreflang="{code}" href="{BASE}{path}">' for code, path in paths.items())
     language_links = []
-    for code, label in [("en", "English"), ("ca", "Català")]:
+    for code, label in LABELS.items():
+        if code not in paths: continue
         current = ' aria-current="page"' if code == lang else ''
         language_links.append(f'<a href="{paths[code]}" lang="{code}" hreflang="{code}"{current}>{label}</a>')
     languages = "".join(language_links)
@@ -78,11 +110,11 @@ def render_page(lang, title, description, body, paths, image=None, article=None)
 <title>{esc(title)} | United for Sitges</title><meta name="description" content="{esc(description)}"><meta name="theme-color" content="#1f3864">
 <link rel="canonical" href="{BASE}{paths[lang]}">{alternate}<link rel="alternate" hreflang="x-default" href="{BASE}{paths['en']}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{BASE}{paths[lang]}">
-<meta property="og:image" content="{BASE}{image or '/share-card-bilingual.jpg'}"><meta property="og:image:alt" content="{esc(article[lang]['image_alt'] if article else 'United for Sitges · Units per Sitges')}"><meta property="og:locale" content="{'ca_ES' if lang == 'ca' else 'en_GB'}">
+<meta property="og:image" content="{BASE}{image or '/share-card-bilingual.jpg'}"><meta property="og:image:alt" content="{esc(article[lang]['image_alt'] if article else 'United for Sitges · Units per Sitges')}"><meta property="og:locale" content="{LOCALES[lang]}">
 <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/css/observatory.css">{structured}</head>
 <body><a class="skip" href="#content">{c['skip']}</a><header class="masthead"><div class="wrap header-row">
 <a class="brand" href="/" aria-label="United for Sitges · Units per Sitges"><img src="/favicon.svg" width="55" height="55" alt=""><span>United for Sitges<br>Units per Sitges</span></a>
-<nav class="header-nav" aria-label="{'Navegació principal' if lang=='ca' else 'Main navigation'}"><a href="/">{c['home']}</a><a href="/community.html">{c['community']}</a><a href="/#elections">{c['elections']}</a><div class="language" aria-label="{'Idioma' if lang=='ca' else 'Language'}">{languages}</div></nav></div></header>
+<nav class="header-nav" aria-label="{ {'ca':'Navegació principal','es':'Navegación principal'}.get(lang,'Main navigation') }"><a href="/">{c['home']}</a><a href="/community.html">{c['community']}</a><a href="/#elections">{c['elections']}</a><div class="language" aria-label="{'Language' if lang=='en' else 'Idioma'}">{languages}</div></nav></div></header>
 <main id="content" class="wrap">{body}</main><footer class="site-footer"><div class="wrap footer-content"><p>{c['footer']}</p><a href="/privacy.html">{c['privacy']}</a></div></footer></body></html>'''
 
 
@@ -95,7 +127,7 @@ def build():
     for a in all_articles:
         assert a["status"] in ("published", "draft")
         for date in (a["published"], a["updated"]): dt.date.fromisoformat(date)
-        for lang in COPY:
+        for lang in article_langs(a):
             assert a[lang]["title"] and a[lang]["sections"]
             assert all(ch in "abcdefghijklmnopqrstuvwxyz0123456789-" for ch in a[lang]["slug"])
         for s in a["sources"]: assert urlparse(s["url"]).scheme == "https"
@@ -111,25 +143,28 @@ def build():
         paths = {code:listing_path(code) for code in COPY}
         body = f'<section class="hero"><p class="eyebrow">United for Sitges · Units per Sitges</p><h1>{c["name"]}</h1><p class="intro">{c["intro"]}</p><p>{c["description"]}</p><p class="editorial-note">{c["note"]}</p></section><div class="article-list">{"".join(cards) or esc(c["no_posts"])}</div><section class="method"><h2>{c["method"]}</h2><p>{c["method_text"]}</p><p class="corrections">{c["correction"]} <a href="mailto:hello@unitedforsitges.com">hello@unitedforsitges.com</a>.</p></section>'
         outputs[paths[lang]+"index.html"] = render_page(lang,c["name"],c["description"],body,paths)
+    for lang in list(COPY) + list(EXTRA):
+        c = COPY.get(lang) or EXTRA[lang]
         for a in articles:
-            t=a[lang]; paths={code:article_path(a,code) for code in COPY}
+            if lang not in a: continue
+            t=a[lang]; paths={code:article_path(a,code) for code in article_langs(a)}
             sections=[]; links=[]
             for n,s in enumerate(t["sections"],1):
                 anchor=f"section-{n}"
-                paragraphs="".join(f'<p>{esc(x)}</p>' for x in s.get("paragraphs",[]))
+                paragraphs="".join(render_item(x) for x in s.get("paragraphs",[]))
                 bullets='<ul>'+''.join(f'<li>{esc(x)}</li>' for x in s["bullets"] )+'</ul>' if s.get("bullets") else ''
                 sections.append(f'<section id="{anchor}"><p class="label">{esc(s["label"])}</p><h2>{esc(s["title"])}</h2>{paragraphs}{bullets}</section>')
-                links.append(f'<a href="#{anchor}">{esc(s["label"])}</a>')
+                links.append(f'<a href="#{anchor}">{esc(s.get("nav", s["label"]))}</a>')
             sources=''.join(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a><span class="source-date">{esc(s["publisher"])} · <time datetime="{s["date"]}">{date_label(s["date"],lang)}</time></span></li>' for s in a["sources"])
             facebook_label = c['discuss'] if '/permalink.php?' in a['facebook_url'] else c['follow']
-            body=f'''<div class="article-top"><div><p class="breadcrumbs"><a href="{listing_path(lang)}">{c['name']}</a> / {esc(t['category'])}</p><span class="tag">{esc(t['category'])}</span><h1>{esc(t['title'])}</h1><p class="intro">{esc(t['summary'])}</p><p class="meta">{c['by']}<br>{c['published']}: <time datetime="{a['published']}">{date_label(a['published'],lang)}</time> · {c['updated']}: <time datetime="{a['updated']}">{date_label(a['updated'],lang)}</time></p></div><figure><img class="article-image" src="{t['image']}" alt="{esc(t['image_alt'])}" width="1254" height="1254"><figcaption>{c['illustration']}</figcaption></figure></div>
-<div class="article-layout"><article class="article-body">{''.join(sections)}<p><a class="button" href="{esc(a['facebook_url'])}">{facebook_label}</a></p><section class="sources" id="sources"><h2>{c['sources']}</h2><ol>{sources}</ol></section><p class="corrections">{c['correction']} <a href="mailto:hello@unitedforsitges.com">hello@unitedforsitges.com</a>.</p><p><a class="back" href="{listing_path(lang)}">{c['back']}</a></p></article><nav class="reading-nav" aria-label="{c['contents']}"><strong>{c['contents']}</strong>{''.join(links)}<a href="#sources">{c['sources']}</a></nav></div>'''
+            body=f'''<div class="article-top"><div><p class="breadcrumbs"><a href="{listing_path('ca' if lang=='ca' else 'en')}">{c['name']}</a> / {esc(t['category'])}</p><span class="tag">{esc(t['category'])}</span><h1>{esc(t['title'])}</h1><p class="intro">{esc(t['summary'])}</p><p class="meta">{esc(t.get('byline', c['by']))}<br>{c['published']}: <time datetime="{a['published']}">{date_label(a['published'],lang)}</time> · {c['updated']}: <time datetime="{a['updated']}">{date_label(a['updated'],lang)}</time></p></div><figure><img class="article-image" src="{t['image']}" alt="{esc(t['image_alt'])}" width="1254" height="1254"><figcaption>{c['illustration']}</figcaption></figure></div>
+<div class="article-layout"><article class="article-body">{''.join(sections)}<p><a class="button" href="{esc(a['facebook_url'])}">{facebook_label}</a></p><section class="sources" id="sources"><h2>{c['sources']}</h2><ol>{sources}</ol></section><p class="corrections">{c['correction']} <a href="mailto:hello@unitedforsitges.com">hello@unitedforsitges.com</a>.</p><p><a class="back" href="{listing_path('ca' if lang=='ca' else 'en')}">{c['back']}</a></p></article><nav class="reading-nav" aria-label="{c['contents']}"><strong>{c['contents']}</strong>{''.join(links)}<a href="#sources">{c['sources']}</a></nav></div>'''
             outputs[paths[lang]+"index.html"]=render_page(lang,t["title"],t["summary"],body,paths,t["image"],a)
     for path, content in outputs.items():
         dest=ROOT/path.lstrip('/')
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_text(content,encoding="utf-8")
-    print(f"Built {len(outputs)} English/Catalan pages from {len(articles)} published article(s).")
+    print(f"Built {len(outputs)} pages from {len(articles)} published article(s).")
 
 
 if __name__ == "__main__":

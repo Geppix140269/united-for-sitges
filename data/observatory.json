@@ -399,6 +399,447 @@
           }
         ]
       }
+    },
+    {
+      "id": "sitges-housing-market-2026-12-07",
+      "status": "published",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Idescat · Incasòl",
+          "date": "2026-11-25",
+          "title": "Lloguer: contractes nous, Sitges (taula 22999)",
+          "url": "https://www.idescat.cat/pub/?id=lh&n=22999&geo=mun:082704"
+        },
+        {
+          "publisher": "INE",
+          "date": "2026-11-25",
+          "title": "Atlas de distribución de renta de los hogares (tabla 30896)",
+          "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=30896"
+        },
+        {
+          "publisher": "INE",
+          "date": "2026-11-25",
+          "title": "Atlas de distribución de renta de los hogares (tabla 30897)",
+          "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=30897"
+        },
+        {
+          "publisher": "INE",
+          "date": "2026-11-25",
+          "title": "Atlas de distribución de renta de los hogares (tabla 30900)",
+          "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=30900"
+        },
+        {
+          "publisher": "INE",
+          "date": "2026-11-25",
+          "title": "Atlas de distribución de renta de los hogares (tabla 37686)",
+          "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=37686"
+        },
+        {
+          "publisher": "Generalitat de Catalunya",
+          "date": "2026-11-25",
+          "title": "Estadística de les compravendes d'habitatge 2025 (taules 1.2.A i 1.2.B)",
+          "url": "https://habitatge.gencat.cat/web/.content/home/dades/estadistiques/01_Estadistiques_de_construccio_i_mercat_immobiliari/02_Compravenda_i_preu_de_venda/02_Compravendes_d_habitatges_registrades_i_el_preu_de_venda/Estadistica_PDF/Compravendes_2025.pdf"
+        },
+        {
+          "publisher": "Diputació de Barcelona · Secretaria d'Habitatge",
+          "date": "2026-11-25",
+          "title": "Indicadors Municipals d'Habitatge, Sitges",
+          "url": "https://media.diba.cat/diba/indicadors-habitatge/plots/plots/08270.pdf"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-25",
+          "title": "Cens 2021: habitatges principals i no principals (taula 16991)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=16991&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-25",
+          "title": "Cens 2021: règim de tinença (taula 310)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=310&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-25",
+          "title": "Cens 2021: tinença segons la nacionalitat (taula 17306)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=17306&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat",
+          "date": "2026-11-26",
+          "title": "Construcció d'habitatges: iniciats i acabats (taula 86)",
+          "url": "https://www.idescat.cat/pub/?id=habit&n=86&geo=mun:082704"
+        },
+        {
+          "publisher": "Generalitat de Catalunya",
+          "date": "2026-11-26",
+          "title": "Registre de Turisme de Catalunya, dades obertes",
+          "url": "https://analisi.transparenciacatalunya.cat/resource/t2h3-cgys"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-11-26",
+          "title": "Pla Local d'Habitatge 2025-2030 (taules 31, 32 i 53; p. 135)",
+          "url": "https://www.sitges.cat/serveis/habitatge/documents/plh_def.pdf"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-11-23",
+          "title": "El Ple de novembre porta a aprovació les bases per adjudicar 23 pisos de protecció oficial",
+          "url": "https://www.sitges.cat/actualitat/noticies/el-ple-de-novembre-porta-a-aprovacio-les-bases-per-adjudicar-23-pisos-de-proteccio-oficial"
+        },
+        {
+          "publisher": "Idescat",
+          "date": "2026-11-26",
+          "title": "Naixements (taula 364)",
+          "url": "https://www.idescat.cat/pub/?id=naix&n=364&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat",
+          "date": "2026-11-26",
+          "title": "Defuncions (taula 365)",
+          "url": "https://www.idescat.cat/pub/?id=def&n=365&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-26",
+          "title": "Migracions per nacionalitat (taula 21137)",
+          "url": "https://www.idescat.cat/pub/?id=mm&n=21137&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-26",
+          "title": "Migracions per origen i destinació (taula 5489)",
+          "url": "https://www.idescat.cat/pub/?id=mm&n=5489&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-26",
+          "title": "Migracions per edat (taula 6382)",
+          "url": "https://www.idescat.cat/pub/?id=mm&n=6382&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-26",
+          "title": "Saldo migratori amb el Garraf (taula 223)",
+          "url": "https://www.idescat.cat/pub/?id=mm&n=223&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-25",
+          "title": "Població per nacionalitat (taula 5992)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=5992&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-25",
+          "title": "Població estrangera per país (taula 6000)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=6000&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-25",
+          "title": "Població per nacionalitat i edat (taula 16354)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=16354&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-11-25",
+          "title": "Població per any d'arribada (taula 7572)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=7572&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat",
+          "date": "2026-11-26",
+          "title": "Projeccions de població 2024-2044, base 2024",
+          "url": "https://www.idescat.cat/novetats/?id=5285"
+        }
+      ],
+      "en": {
+        "slug": "sitges-housing-market",
+        "title": "The Sitges housing market: dear, tight and tightening",
+        "summary": "What public data say about prices, rents, supply and demand in one of the most expensive towns in Catalonia.",
+        "category": "Housing",
+        "byline": "United for Sitges research",
+        "image": "/observatory/assets/housing-en.webp",
+        "image_alt": "Average sale price in Sitges: €5,378 per square metre in 2025, compared with Vilanova i la Geltrú and Vilafranca del Penedès.",
+        "sections": [
+          {
+            "title": "The dearest in the area",
+            "label": "The data",
+            "paragraphs": [
+              "Sitges is one of the dearest places in Catalonia to buy a home. In 2025 the 506 homes sold in the town fetched an average of €516,700, or €5,378 per square metre; per square metre, only Cadaqués was more expensive. A few kilometres away the same money buys far more. In 2024 a square metre cost €5,203 in Sitges, €2,994 in Vilanova i la Geltrú and €1,843 in Vilafranca del Penedès.",
+              {
+                "figure": "/observatory/assets/housing/en-price.svg",
+                "caption": "Secretaria d'Habitatge via Diputació de Barcelona, Indicadors Municipals d'Habitatge, 2024. Average, not median, prices of registered sales."
+              },
+              "Renting tells the same story. New contracts in Sitges averaged €1,295 a month in 2025, 71% more than in 2015; across Catalonia the rise was 54%. In Vilanova the same measure stood at €845."
+            ],
+            "nav": "The dearest in the area"
+          },
+          {
+            "title": "Rents rising faster than incomes",
+            "label": "The data",
+            "paragraphs": [
+              "Prices reflect income as well as scarcity. Sitges households are richer than their neighbours, with an average net income of €54,690 in 2024, and more unequal. The Gini index, a standard measure of income inequality on which 0 means every household earns the same and 100 means one household earns everything, stands at 38.9 in Sitges, against 28.7 to 34.9 nearby. Even so, a new rent takes 28.7% of average household income, the highest share of six neighbouring towns and close to the 30% that Catalonia's housing plan treats as the limit of affordability.",
+              {
+                "figure": "/observatory/assets/housing/en-ratio.svg",
+                "caption": "Incasòl via Idescat, average rent of new contracts, 2024; INE, Household Income Distribution Atlas, 2024. United for Sitges calculation. Average income includes homeowners who pay no rent."
+              },
+              "The gap is widening. Between 2020 and 2024 household incomes rose by 28% and new rents by 30%, more than half of that in 2024 alone.",
+              {
+                "figure": "/observatory/assets/housing/en-lines.svg",
+                "caption": "INE, Household Income Distribution Atlas, average net income per household; Incasòl via Idescat, average rent of new contracts. United for Sitges calculation."
+              }
+            ],
+            "nav": "Rents rising faster than incomes"
+          },
+          {
+            "title": "Little land, slow building",
+            "label": "The data",
+            "paragraphs": [
+              "Much of the pressure comes from supply. Squeezed between the sea and the Garraf hills, Sitges had 19,230 homes at the 2021 census, and only two in three of them (12,861) were anyone's main residence. The rest were second homes, empty flats or places used for part of the year. In November 2026 the Catalan tourism register listed 1,700 active holiday lets.",
+              "New building barely moves the total. Work began on 194 homes in 2024 and 192 in 2025, while just 129 and 66 were completed. Sant Pere de Ribes, next door, started 650 in 2024 alone. Current planning allows for 2,991 more homes in Sitges, 661 of them protected, but most are still on paper.",
+              "The protected sector is small. In 2023, 537 homes had public protection, three-quarters of them rented, while 1,936 people were on the register of applicants a year later. Of the 482 protected homes the council has announced, none is yet built, and the rules for allocating 23 social-rent flats were approved only on 25 November 2026."
+            ],
+            "nav": "Little land, slow building"
+          },
+          {
+            "title": "Demand keeps arriving",
+            "label": "The data",
+            "paragraphs": [
+              "Demand, meanwhile, keeps arriving. Deaths outnumber births (256 against 157 in 2024), so the town grows only through migration: on 1 January 2026 it had 32,795 residents (provisional), 105 more than a year earlier. In 2024 foreign nationals added a net 370 residents, while Spanish nationals lost 90. Sitges also loses people to the rest of the Garraf every year, 230 in 2024. On top of the resident population sits a seasonal one, equivalent in 2024 to 5,003 people living in the town all year round.",
+              "The result is an unusually large rental market. In 2021, 27.8% of Sitges households rented, against 22.9% in the Garraf and 23.2% in Catalonia. Households made up only of foreign nationals were twice as likely to rent as Spanish-only ones, but more than half of all renting households were entirely Spanish. Whoever rents is exposed to the same prices.",
+              {
+                "figure": "/observatory/assets/housing/en-who.svg",
+                "caption": "Idescat, from the INE 2021 Population and Housing Census: rented households by nationality of members, Sitges. Shares: United for Sitges calculation."
+              }
+            ],
+            "nav": "Demand keeps arriving"
+          },
+          {
+            "title": "International residents and prices",
+            "label": "What the data show",
+            "paragraphs": [
+              "Are international residents pushing prices up? It is a common view in town, but the public figures do not bear it out. Two in three of the 8,979 residents with a foreign passport are aged 25 to 64, and only 975 are 65 or older. Households made up only of foreign nationals rent more often than Spanish ones, and on Spanish tax data more than one foreign national in four lives on under €10,000 a year per consumption unit, against one Spaniard in twelve.",
+              "Those tax figures can miss income earned abroad, and none of this rules out wealthy buyers from anywhere, Spanish or foreign: almost a quarter of household income in Sitges comes from sources other than wages, pensions or benefits. But no public statistic records who buys, and the residents the data do show look much more like tenants under pressure than like buyers setting the price."
+            ],
+            "nav": "International residents and prices"
+          },
+          {
+            "title": "A tighter market ahead",
+            "label": "The data",
+            "paragraphs": [
+              "The outlook is for a tighter market. Of four plausible paths for the population to 2036, three from Idescat, the Catalan statistics office, and one extending the recent trend, two would outgrow the roughly 37,500 people that current planning can house, even if every pending home were built and occupied like today's.",
+              {
+                "figure": "/observatory/assets/housing/en-scen.svg",
+                "caption": "Idescat, Population projections 2024-2044 (base 2024), low, medium and high scenarios; recent-pace scenario and planning capacity: United for Sitges calculation from Idescat and the Sitges Local Housing Plan, table 53, p. 116."
+              }
+            ],
+            "nav": "A tighter market ahead"
+          },
+          {
+            "title": "Measured, not yet explained",
+            "label": "Our analysis",
+            "paragraphs": [
+              "The arithmetic is simple enough. Limited land, a third of the stock outside year-round use and slow construction meet demand from households that can pay, and prices follow. Those who cannot pay move a few kilometres down the coast or inland. Three things would change the sums: more homes built, more of the existing homes lived in all year, and a faster pipeline of protected housing.",
+              "What the public data cannot yet say is who is buying, and how many of the young people raised in Sitges manage to stay. The housing plan estimates that up to 211 young households could be priced out of renting between 2025 and 2030, but that is a model, not a count. Until the figures exist, the Sitges housing market can be measured, but not fully explained."
+            ],
+            "nav": "Measured, not yet explained"
+          }
+        ]
+      },
+      "ca": {
+        "slug": "mercat-habitatge-sitges",
+        "title": "El mercat de l'habitatge a Sitges: car, escàs i cada cop més tens",
+        "summary": "El que diuen les dades públiques sobre preus, lloguers, oferta i demanda en un dels municipis més cars de Catalunya.",
+        "category": "Habitatge",
+        "byline": "Recerca de United for Sitges",
+        "image": "/observatory/assets/housing-ca.webp",
+        "image_alt": "Preu mitjà de venda a Sitges: 5.378 € per metre quadrat el 2025, comparat amb Vilanova i la Geltrú i Vilafranca del Penedès.",
+        "sections": [
+          {
+            "title": "El més car de l’entorn",
+            "label": "Les dades",
+            "paragraphs": [
+              "Sitges és un dels llocs més cars de Catalunya per comprar un habitatge. El 2025, els 506 habitatges venuts al municipi van assolir un preu mitjà de 516.700 euros, o 5.378 euros per metre quadrat; per metre quadrat, només Cadaqués era més car. A pocs quilòmetres, els mateixos diners donen per a molt més. El 2024, el metre quadrat costava 5.203 euros a Sitges, 2.994 a Vilanova i la Geltrú i 1.843 a Vilafranca del Penedès.",
+              {
+                "figure": "/observatory/assets/housing/ca-price.svg",
+                "caption": "Secretaria d'Habitatge via Diputació de Barcelona, Indicadors Municipals d'Habitatge, 2024. Preus mitjans, no medians, de compravendes registrades."
+              },
+              "El lloguer explica la mateixa història. Els contractes nous a Sitges van costar de mitjana 1.295 euros al mes el 2025, un 71% més que el 2015; al conjunt de Catalunya la pujada va ser del 54%. A Vilanova, la mateixa mesura era de 845 euros."
+            ],
+            "nav": "El més car de l’entorn"
+          },
+          {
+            "title": "Els lloguers pugen més que els ingressos",
+            "label": "Les dades",
+            "paragraphs": [
+              "Els preus reflecteixen tant els ingressos com l'escassetat. Les llars de Sitges són més riques que les dels veïns, amb un ingrés net mitjà de 54.690 euros el 2024, i més desiguals. L'índex de Gini, una mesura habitual de la desigualtat d'ingressos en què 0 vol dir que totes les llars guanyen el mateix i 100 que una sola llar ho guanya tot, és de 38,9 a Sitges, davant de valors d'entre 28,7 i 34,9 als municipis propers. Tot i així, un lloguer nou s'emporta el 28,7% de l'ingrés mitjà d'una llar, la proporció més alta de sis municipis veïns i a prop del 30% que el pla d'habitatge de Catalunya considera el límit del que és assequible.",
+              {
+                "figure": "/observatory/assets/housing/ca-ratio.svg",
+                "caption": "Incasòl via Idescat, lloguer mitjà dels contractes nous, 2024; INE, Atles de distribució de renda de les llars, 2024. Càlcul de United for Sitges. L'ingrés mitjà inclou els propietaris que no paguen lloguer."
+              },
+              "La bretxa s'eixampla. Entre el 2020 i el 2024, els ingressos de les llars van pujar un 28% i els lloguers nous un 30%, més de la meitat només el 2024.",
+              {
+                "figure": "/observatory/assets/housing/ca-lines.svg",
+                "caption": "INE, Atles de distribució de renda de les llars, ingrés net mitjà per llar; Incasòl via Idescat, lloguer mitjà dels contractes nous. Càlcul de United for Sitges."
+              }
+            ],
+            "nav": "Els lloguers pugen més que els ingressos"
+          },
+          {
+            "title": "Poc sòl i poca obra nova",
+            "label": "Les dades",
+            "paragraphs": [
+              "Bona part de la pressió ve de l'oferta. Encaixat entre el mar i el massís del Garraf, Sitges tenia 19.230 habitatges al cens del 2021, i només dos de cada tres (12.861) eren la residència principal d'algú. La resta eren segones residències, pisos buits o cases que s'utilitzen una part de l'any. El novembre del 2026, el registre de turisme de Catalunya comptava 1.700 habitatges d'ús turístic actius.",
+              "L'obra nova gairebé no mou el total. El 2024 se'n van començar 194 i el 2025, 192, i només se'n van acabar 129 i 66. Sant Pere de Ribes, al costat, en va començar 650 només el 2024. El planejament vigent permet 2.991 habitatges més a Sitges, 661 dels quals protegits, però la majoria encara són sobre el paper.",
+              "El sector protegit és petit. El 2023, 537 habitatges tenien protecció pública, tres quartes parts de lloguer, i un any després hi havia 1.936 persones inscrites al registre de sol·licitants. Dels 482 habitatges protegits anunciats per l'Ajuntament no n'hi ha cap de construït, i les bases per adjudicar 23 pisos de lloguer social es van aprovar el 25 de novembre del 2026."
+            ],
+            "nav": "Poc sòl i poca obra nova"
+          },
+          {
+            "title": "La demanda continua arribant",
+            "label": "Les dades",
+            "paragraphs": [
+              "Mentrestant, la demanda continua arribant. Les defuncions superen els naixements (256 davant 157 el 2024), de manera que el municipi només creix per migració: a 1 de gener del 2026 tenia 32.795 residents (dada provisional), 105 més que un any abans. El 2024, els estrangers van sumar 370 residents nets, mentre que els espanyols en van perdre 90. Sitges també perd població cap a la resta del Garraf cada any, 230 persones el 2024. A la població resident s'hi suma una població estacional, equivalent el 2024 a 5.003 persones vivint al municipi tot l'any.",
+              "El resultat és un mercat de lloguer especialment gran. El 2021, el 27,8% de les llars de Sitges vivia de lloguer, davant el 22,9% del Garraf i el 23,2% de Catalunya. Les llars formades només per estrangers llogaven el doble que les formades només per espanyols, però més de la meitat de totes les llars que llogaven eren íntegrament espanyoles. Qui lloga està exposat als mateixos preus.",
+              {
+                "figure": "/observatory/assets/housing/ca-who.svg",
+                "caption": "Idescat, a partir del Cens de població i habitatges 2021 de l'INE: llars de lloguer segons la nacionalitat dels seus membres, Sitges. Percentatges: càlcul de United for Sitges."
+              }
+            ],
+            "nav": "La demanda continua arribant"
+          },
+          {
+            "title": "Residents internacionals i preus",
+            "label": "El que mostren les dades",
+            "paragraphs": [
+              "Són els residents internacionals els que fan pujar els preus? És una opinió estesa al poble, però les xifres públiques no la confirmen. Dos de cada tres dels 8.979 residents amb passaport estranger tenen entre 25 i 64 anys, i només 975 en tenen 65 o més. Les llars formades només per estrangers lloguen més sovint que les espanyoles i, segons les dades fiscals espanyoles, més d'un de cada quatre estrangers viu amb menys de 10.000 euros l'any per unitat de consum, davant d'un de cada dotze espanyols.",
+              "Aquestes xifres fiscals poden no recollir ingressos obtinguts a l'estranger, i res d'això no descarta compradors rics de qualsevol origen, espanyols o estrangers: gairebé una quarta part de la renda de les llars de Sitges prové de fonts diferents del salari, les pensions o les prestacions. Però cap estadística pública no registra qui compra, i els residents que sí que apareixen a les dades s'assemblen molt més a llogaters sota pressió que a compradors que fixen el preu."
+            ],
+            "nav": "Residents internacionals i preus"
+          },
+          {
+            "title": "Un mercat més tens",
+            "label": "Les dades",
+            "paragraphs": [
+              "Les perspectives apunten a un mercat més tens. De quatre trajectòries possibles de la població fins al 2036, tres d'Idescat, l'Institut d'Estadística de Catalunya, i una que allarga la tendència recent, dues superarien les aproximadament 37.500 persones que pot allotjar el planejament vigent, encara que es construïssin tots els habitatges pendents i s'ocupessin com els d'avui.",
+              {
+                "figure": "/observatory/assets/housing/ca-scen.svg",
+                "caption": "Idescat, Projeccions de població 2024-2044 (base 2024), escenaris baix, mitjà i alt; escenari de ritme recent i capacitat del planejament: càlcul de United for Sitges a partir d'Idescat i del Pla Local d'Habitatge de Sitges, taula 53, p. 116."
+              }
+            ],
+            "nav": "Un mercat més tens"
+          },
+          {
+            "title": "Mesurat, però encara no explicat",
+            "label": "La nostra anàlisi",
+            "paragraphs": [
+              "L'aritmètica és senzilla. Sòl limitat, un terç del parc fora de l'ús permanent i una construcció lenta es troben amb una demanda de llars que poden pagar, i els preus segueixen. Qui no pot pagar se'n va uns quilòmetres més enllà, per la costa o cap a l'interior. Tres coses canviarien els comptes: construir més habitatges, que més dels existents s'habitin tot l'any i accelerar l'habitatge protegit.",
+              "El que les dades públiques encara no poden dir és qui compra, ni quants dels joves criats a Sitges aconsegueixen quedar-s'hi. El pla local d'habitatge estima que fins a 211 llars joves podrien quedar fora del lloguer entre el 2025 i el 2030, però és un model, no un recompte. Mentre aquestes xifres no existeixin, el mercat de l'habitatge de Sitges es pot mesurar, però no explicar del tot."
+            ],
+            "nav": "Mesurat, però encara no explicat"
+          }
+        ]
+      },
+      "es": {
+        "slug": "mercado-vivienda-sitges",
+        "title": "El mercado de la vivienda en Sitges: caro, escaso y cada vez más tenso",
+        "summary": "Lo que dicen los datos públicos sobre precios, alquileres, oferta y demanda en uno de los municipios más caros de Cataluña.",
+        "category": "Vivienda",
+        "byline": "Investigación de United for Sitges",
+        "image": "/observatory/assets/housing-es.webp",
+        "image_alt": "Precio medio de venta en Sitges: 5.378 € por metro cuadrado en 2025, comparado con Vilanova i la Geltrú y Vilafranca del Penedès.",
+        "sections": [
+          {
+            "title": "El más caro del entorno",
+            "label": "Los datos",
+            "paragraphs": [
+              "Sitges es uno de los lugares más caros de Cataluña para comprar una vivienda. En 2025, las 506 viviendas vendidas en el municipio alcanzaron un precio medio de 516.700 euros, o 5.378 euros por metro cuadrado; por metro cuadrado, solo Cadaqués era más caro. A pocos kilómetros, el mismo dinero da para mucho más. En 2024, el metro cuadrado costaba 5.203 euros en Sitges, 2.994 en Vilanova i la Geltrú y 1.843 en Vilafranca del Penedès.",
+              {
+                "figure": "/observatory/assets/housing/es-price.svg",
+                "caption": "Secretaria d'Habitatge vía Diputació de Barcelona, Indicadors Municipals d'Habitatge, 2024. Precios medios, no medianos, de compraventas registradas."
+              },
+              "El alquiler cuenta la misma historia. Los contratos nuevos en Sitges costaron de media 1.295 euros al mes en 2025, un 71% más que en 2015; en el conjunto de Cataluña la subida fue del 54%. En Vilanova, la misma medida era de 845 euros."
+            ],
+            "nav": "El más caro del entorno"
+          },
+          {
+            "title": "Los alquileres suben más que los ingresos",
+            "label": "Los datos",
+            "paragraphs": [
+              "Los precios reflejan tanto los ingresos como la escasez. Los hogares de Sitges son más ricos que los de sus vecinos, con un ingreso neto medio de 54.690 euros en 2024, y más desiguales. El índice de Gini, una medida habitual de la desigualdad de ingresos en la que 0 significa que todos los hogares ganan lo mismo y 100 que un solo hogar lo gana todo, es de 38,9 en Sitges, frente a valores de entre 28,7 y 34,9 en los municipios cercanos. Aun así, un alquiler nuevo se lleva el 28,7% del ingreso medio de un hogar, la proporción más alta de seis municipios vecinos y cerca del 30% que el plan de vivienda de Cataluña considera el límite de lo asequible.",
+              {
+                "figure": "/observatory/assets/housing/es-ratio.svg",
+                "caption": "Incasòl vía Idescat, alquiler medio de contratos nuevos, 2024; INE, Atlas de distribución de renta de los hogares, 2024. Cálculo de United for Sitges. El ingreso medio incluye a los propietarios que no pagan alquiler."
+              },
+              "La brecha se agranda. Entre 2020 y 2024, los ingresos de los hogares subieron un 28% y los alquileres nuevos un 30%, más de la mitad de ello solo en 2024.",
+              {
+                "figure": "/observatory/assets/housing/es-lines.svg",
+                "caption": "INE, Atlas de distribución de renta de los hogares, ingreso neto medio por hogar; Incasòl vía Idescat, alquiler medio de contratos nuevos. Cálculo de United for Sitges."
+              }
+            ],
+            "nav": "Los alquileres suben más que los ingresos"
+          },
+          {
+            "title": "Poco suelo y poca obra nueva",
+            "label": "Los datos",
+            "paragraphs": [
+              "Buena parte de la presión viene de la oferta. Encajado entre el mar y el macizo del Garraf, Sitges tenía 19.230 viviendas en el censo de 2021, y solo dos de cada tres (12.861) eran la residencia principal de alguien. El resto eran segundas residencias, pisos vacíos o casas que se usan parte del año. En noviembre de 2026, el registro de turismo de Cataluña contaba 1.700 viviendas de uso turístico activas.",
+              "La obra nueva apenas mueve el total. En 2024 se empezaron 194 viviendas y en 2025, 192, y solo se terminaron 129 y 66. Sant Pere de Ribes, al lado, empezó 650 solo en 2024. El planeamiento vigente permite 2.991 viviendas más en Sitges, 661 de ellas protegidas, pero la mayoría siguen sobre el papel.",
+              "El sector protegido es pequeño. En 2023, 537 viviendas tenían protección pública, tres cuartas partes de alquiler, y un año después había 1.936 personas inscritas en el registro de solicitantes. De las 482 viviendas protegidas anunciadas por el Ayuntamiento no hay ninguna construida, y las bases para adjudicar 23 pisos de alquiler social se aprobaron el 25 de noviembre de 2026."
+            ],
+            "nav": "Poco suelo y poca obra nueva"
+          },
+          {
+            "title": "La demanda sigue llegando",
+            "label": "Los datos",
+            "paragraphs": [
+              "Mientras tanto, la demanda sigue llegando. Las defunciones superan a los nacimientos (256 frente a 157 en 2024), de modo que el municipio solo crece por migración: a 1 de enero de 2026 tenía 32.795 residentes (dato provisional), 105 más que un año antes. En 2024, los extranjeros sumaron 370 residentes netos, mientras que los españoles perdieron 90. Sitges también pierde población hacia el resto del Garraf cada año, 230 personas en 2024. A la población residente se suma una estacional, equivalente en 2024 a 5.003 personas viviendo en el municipio todo el año.",
+              "El resultado es un mercado de alquiler especialmente grande. En 2021, el 27,8% de los hogares de Sitges vivía de alquiler, frente al 22,9% del Garraf y el 23,2% de Cataluña. Los hogares formados solo por extranjeros alquilaban el doble que los formados solo por españoles, pero más de la mitad de todos los hogares que alquilaban eran íntegramente españoles. Quien alquila está expuesto a los mismos precios.",
+              {
+                "figure": "/observatory/assets/housing/es-who.svg",
+                "caption": "Idescat, a partir del Censo de población y viviendas 2021 del INE: hogares de alquiler según la nacionalidad de sus miembros, Sitges. Porcentajes: cálculo de United for Sitges."
+              }
+            ],
+            "nav": "La demanda sigue llegando"
+          },
+          {
+            "title": "Residentes internacionales y precios",
+            "label": "Lo que muestran los datos",
+            "paragraphs": [
+              "¿Son los residentes internacionales los que hacen subir los precios? Es una opinión extendida en el pueblo, pero las cifras públicas no la confirman. Dos de cada tres de los 8.979 residentes con pasaporte extranjero tienen entre 25 y 64 años, y solo 975 tienen 65 o más. Los hogares formados solo por extranjeros alquilan más a menudo que los españoles y, según los datos fiscales españoles, más de uno de cada cuatro extranjeros vive con menos de 10.000 euros al año por unidad de consumo, frente a uno de cada doce españoles.",
+              "Esas cifras fiscales pueden no recoger ingresos obtenidos en el extranjero, y nada de esto descarta compradores ricos de cualquier origen, españoles o extranjeros: casi una cuarta parte de la renta de los hogares de Sitges procede de fuentes distintas del salario, las pensiones o las prestaciones. Pero ninguna estadística pública registra quién compra, y los residentes que sí aparecen en los datos se parecen mucho más a inquilinos bajo presión que a compradores que fijan el precio."
+            ],
+            "nav": "Residentes internacionales y precios"
+          },
+          {
+            "title": "Un mercado más tenso",
+            "label": "Los datos",
+            "paragraphs": [
+              "Las perspectivas apuntan a un mercado más tenso. De cuatro trayectorias posibles de la población hasta 2036, tres de Idescat, el instituto de estadística de Cataluña, y una que prolonga la tendencia reciente, dos superarían las 37.500 personas aproximadamente que puede alojar el planeamiento vigente, aunque se construyeran todas las viviendas pendientes y se ocuparan como las de hoy.",
+              {
+                "figure": "/observatory/assets/housing/es-scen.svg",
+                "caption": "Idescat, Proyecciones de población 2024-2044 (base 2024), escenarios bajo, medio y alto; escenario de ritmo reciente y capacidad del planeamiento: cálculo de United for Sitges a partir de Idescat y del Pla Local d'Habitatge de Sitges, tabla 53, p. 116."
+              }
+            ],
+            "nav": "Un mercado más tenso"
+          },
+          {
+            "title": "Medido, pero aún no explicado",
+            "label": "Nuestro análisis",
+            "paragraphs": [
+              "La aritmética es sencilla. Suelo limitado, un tercio del parque fuera del uso permanente y una construcción lenta se encuentran con una demanda de hogares que pueden pagar, y los precios siguen. Quien no puede pagar se va unos kilómetros más allá, por la costa o hacia el interior. Tres cosas cambiarían las cuentas: construir más viviendas, que más de las existentes se habiten todo el año y acelerar la vivienda protegida.",
+              "Lo que los datos públicos aún no pueden decir es quién compra, ni cuántos de los jóvenes criados en Sitges consiguen quedarse. El plan local de vivienda estima que hasta 211 hogares jóvenes podrían quedar fuera del alquiler entre 2025 y 2030, pero es un modelo, no un recuento. Mientras esas cifras no existan, el mercado de la vivienda de Sitges se puede medir, pero no explicar del todo."
+            ],
+            "nav": "Medido, pero aún no explicado"
+          }
+        ]
+      }
     }
   ]
 }

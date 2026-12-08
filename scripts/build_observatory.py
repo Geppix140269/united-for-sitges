@@ -17,7 +17,7 @@ COPY = {
         "note": "We separate documented facts, attributed views and our analysis. Proposals are distinguished from approved decisions and delivery. We welcome perspectives from across the community and apply the same standards to every political group.",
         "published": "Published", "updated": "Last checked", "by": "United for Sitges editorial team",
         "sources": "Sources", "contents": "In this article", "illustration": "Illustration · United for Sitges",
-        "discuss": "Discuss this on Facebook", "follow": "Follow United for Sitges on Facebook", "instagram": "Follow us on Instagram", "back": "← All Observatory articles",
+        "discuss": "Discuss this on Facebook", "follow": "Follow United for Sitges on Facebook", "instagram": "Follow us on Instagram", "follow_us": "Follow us on", "back": "← All Observatory articles",
         "method": "How we work", "method_text": "Each article links to the sources we checked and explains what remains uncertain. Our questions invite evidence and different experiences. This is independent civic information, without party endorsements or assumptions about anyone’s political views.",
         "correction": "Have a correction or a source we have missed? Email", "footer": "Independent civic information for everyone who calls Sitges home. Not affiliated with the Town Hall or any political party.",
         "privacy": "Privacy", "no_posts": "No articles have been published yet."
@@ -30,12 +30,13 @@ COPY = {
         "note": "Separem els fets documentats, les opinions atribuïdes i la nostra anàlisi. Distingim les propostes de les decisions aprovades i de la seva execució. Acollim perspectives diverses de la comunitat i apliquem els mateixos criteris a tots els grups polítics.",
         "published": "Publicat", "updated": "Darrera comprovació", "by": "Equip editorial d’Units per Sitges",
         "sources": "Fonts", "contents": "En aquest article", "illustration": "Il·lustració · Units per Sitges",
-        "discuss": "Comenta-ho a Facebook", "follow": "Segueix Units per Sitges a Facebook", "instagram": "Segueix-nos a Instagram", "back": "← Tots els articles de l’Observatori",
+        "discuss": "Comenta-ho a Facebook", "follow": "Segueix Units per Sitges a Facebook", "instagram": "Segueix-nos a Instagram", "follow_us": "Segueix-nos a", "back": "← Tots els articles de l’Observatori",
         "method": "Com treballem", "method_text": "Cada article enllaça les fonts consultades i explica què queda per aclarir. Les nostres preguntes conviden a aportar proves i experiències diverses. Fem informació cívica independent, sense donar suport a partits ni pressuposar les opinions polítiques de ningú.",
         "correction": "Tens una correcció o una font que no hem tingut en compte? Escriu a", "footer": "Informació cívica independent per a tothom qui viu a Sitges. Sense vinculació amb l’Ajuntament ni amb cap partit polític.",
         "privacy": "Privacitat", "no_posts": "Encara no s’ha publicat cap article."
     }
 }
+FOOTER_SOCIAL = '<p class="footer-social" style="margin:14px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span>{label}</span><a href="https://www.facebook.com/profile.php?id=61596354068506" style="color:inherit;border:1px solid currentColor;border-radius:99px;padding:3px 12px;text-decoration:none;font-weight:700">Facebook</a><a href="https://www.instagram.com/u4sitges/" style="color:inherit;border:1px solid currentColor;border-radius:99px;padding:3px 12px;text-decoration:none;font-weight:700">Instagram</a><a href="https://chat.whatsapp.com/GgnqjM61goU9cQhOYdmTPS" style="color:inherit;border:1px solid currentColor;border-radius:99px;padding:3px 12px;text-decoration:none;font-weight:700">WhatsApp</a></p>'
 INSTAGRAM_URL = "https://www.instagram.com/u4sitges/"
 # Optional per-article languages: rendered only for articles that include them, with no listing page of their own.
 EXTRA = {
@@ -44,7 +45,7 @@ EXTRA = {
         "elections": "Elecciones 2027", "skip": "Ir al contenido",
         "published": "Publicado", "updated": "Última comprobación", "by": "Equipo editorial de United for Sitges",
         "sources": "Fuentes", "contents": "En este artículo", "illustration": "Ilustración · United for Sitges",
-        "discuss": "Coméntalo en Facebook", "follow": "Sigue a United for Sitges en Facebook", "instagram": "Síguenos en Instagram", "back": "← Todos los artículos del Observatorio",
+        "discuss": "Coméntalo en Facebook", "follow": "Sigue a United for Sitges en Facebook", "instagram": "Síguenos en Instagram", "follow_us": "Síguenos en", "back": "← Todos los artículos del Observatorio",
         "correction": "¿Tienes una corrección o una fuente que no hemos tenido en cuenta? Escribe a", "footer": "Información cívica independiente para todas las personas que viven en Sitges. Sin vinculación con el Ayuntamiento ni con ningún partido político.",
         "privacy": "Privacidad"
     }
@@ -116,7 +117,7 @@ def render_page(lang, title, description, body, paths, image=None, article=None)
 <body><a class="skip" href="#content">{c['skip']}</a><header class="masthead"><div class="wrap header-row">
 <a class="brand" href="/" aria-label="United for Sitges · Units per Sitges"><img src="/favicon.svg" width="55" height="55" alt=""><span>United for Sitges<br>Units per Sitges</span></a>
 <nav class="header-nav" aria-label="{ {'ca':'Navegació principal','es':'Navegación principal'}.get(lang,'Main navigation') }"><a href="/">{c['home']}</a><a href="/community.html">{c['community']}</a><a href="/#elections">{c['elections']}</a><div class="language" aria-label="{'Language' if lang=='en' else 'Idioma'}">{languages}</div></nav></div></header>
-<main id="content" class="wrap">{body}</main><footer class="site-footer"><div class="wrap footer-content"><p>{c['footer']}</p><a href="/privacy.html">{c['privacy']}</a></div></footer></body></html>'''
+<main id="content" class="wrap">{body}</main><footer class="site-footer"><div class="wrap footer-content"><div><p>{c['footer']}</p>{FOOTER_SOCIAL.format(label=c['follow_us'])}</div><a href="/privacy.html">{c['privacy']}</a></div></footer></body></html>'''
 
 
 def build():

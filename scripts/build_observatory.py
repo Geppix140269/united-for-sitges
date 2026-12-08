@@ -17,7 +17,7 @@ COPY = {
         "note": "We separate documented facts, attributed views and our analysis. Proposals are distinguished from approved decisions and delivery. We welcome perspectives from across the community and apply the same standards to every political group.",
         "published": "Published", "updated": "Last checked", "by": "United for Sitges editorial team",
         "sources": "Sources", "contents": "In this article", "illustration": "Illustration · United for Sitges",
-        "discuss": "Discuss this on Facebook", "follow": "Follow United for Sitges on Facebook", "back": "← All Observatory articles",
+        "discuss": "Discuss this on Facebook", "follow": "Follow United for Sitges on Facebook", "instagram": "Follow us on Instagram", "back": "← All Observatory articles",
         "method": "How we work", "method_text": "Each article links to the sources we checked and explains what remains uncertain. Our questions invite evidence and different experiences. This is independent civic information, without party endorsements or assumptions about anyone’s political views.",
         "correction": "Have a correction or a source we have missed? Email", "footer": "Independent civic information for everyone who calls Sitges home. Not affiliated with the Town Hall or any political party.",
         "privacy": "Privacy", "no_posts": "No articles have been published yet."
@@ -30,12 +30,13 @@ COPY = {
         "note": "Separem els fets documentats, les opinions atribuïdes i la nostra anàlisi. Distingim les propostes de les decisions aprovades i de la seva execució. Acollim perspectives diverses de la comunitat i apliquem els mateixos criteris a tots els grups polítics.",
         "published": "Publicat", "updated": "Darrera comprovació", "by": "Equip editorial d’Units per Sitges",
         "sources": "Fonts", "contents": "En aquest article", "illustration": "Il·lustració · Units per Sitges",
-        "discuss": "Comenta-ho a Facebook", "follow": "Segueix Units per Sitges a Facebook", "back": "← Tots els articles de l’Observatori",
+        "discuss": "Comenta-ho a Facebook", "follow": "Segueix Units per Sitges a Facebook", "instagram": "Segueix-nos a Instagram", "back": "← Tots els articles de l’Observatori",
         "method": "Com treballem", "method_text": "Cada article enllaça les fonts consultades i explica què queda per aclarir. Les nostres preguntes conviden a aportar proves i experiències diverses. Fem informació cívica independent, sense donar suport a partits ni pressuposar les opinions polítiques de ningú.",
         "correction": "Tens una correcció o una font que no hem tingut en compte? Escriu a", "footer": "Informació cívica independent per a tothom qui viu a Sitges. Sense vinculació amb l’Ajuntament ni amb cap partit polític.",
         "privacy": "Privacitat", "no_posts": "Encara no s’ha publicat cap article."
     }
 }
+INSTAGRAM_URL = "https://www.instagram.com/u4sitges/"
 # Optional per-article languages: rendered only for articles that include them, with no listing page of their own.
 EXTRA = {
     "es": {
@@ -43,7 +44,7 @@ EXTRA = {
         "elections": "Elecciones 2027", "skip": "Ir al contenido",
         "published": "Publicado", "updated": "Última comprobación", "by": "Equipo editorial de United for Sitges",
         "sources": "Fuentes", "contents": "En este artículo", "illustration": "Ilustración · United for Sitges",
-        "discuss": "Coméntalo en Facebook", "follow": "Sigue a United for Sitges en Facebook", "back": "← Todos los artículos del Observatorio",
+        "discuss": "Coméntalo en Facebook", "follow": "Sigue a United for Sitges en Facebook", "instagram": "Síguenos en Instagram", "back": "← Todos los artículos del Observatorio",
         "correction": "¿Tienes una corrección o una fuente que no hemos tenido en cuenta? Escribe a", "footer": "Información cívica independiente para todas las personas que viven en Sitges. Sin vinculación con el Ayuntamiento ni con ningún partido político.",
         "privacy": "Privacidad"
     }
@@ -158,7 +159,7 @@ def build():
             sources=''.join(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a><span class="source-date">{esc(s["publisher"])} · <time datetime="{s["date"]}">{date_label(s["date"],lang)}</time></span></li>' for s in a["sources"])
             facebook_label = c['discuss'] if '/permalink.php?' in a['facebook_url'] else c['follow']
             body=f'''<div class="article-top"><div><p class="breadcrumbs"><a href="{listing_path('ca' if lang=='ca' else 'en')}">{c['name']}</a> / {esc(t['category'])}</p><span class="tag">{esc(t['category'])}</span><h1>{esc(t['title'])}</h1><p class="intro">{esc(t['summary'])}</p><p class="meta">{esc(t.get('byline', c['by']))}<br>{c['published']}: <time datetime="{a['published']}">{date_label(a['published'],lang)}</time> · {c['updated']}: <time datetime="{a['updated']}">{date_label(a['updated'],lang)}</time></p></div><figure><img class="article-image" src="{t['image']}" alt="{esc(t['image_alt'])}" width="1254" height="1254"><figcaption>{c['illustration']}</figcaption></figure></div>
-<div class="article-layout"><article class="article-body">{''.join(sections)}<p><a class="button" href="{esc(a['facebook_url'])}">{facebook_label}</a></p><section class="sources" id="sources"><h2>{c['sources']}</h2><ol>{sources}</ol></section><p class="corrections">{c['correction']} <a href="mailto:hello@unitedforsitges.com">hello@unitedforsitges.com</a>.</p><p><a class="back" href="{listing_path('ca' if lang=='ca' else 'en')}">{c['back']}</a></p></article><nav class="reading-nav" aria-label="{c['contents']}"><strong>{c['contents']}</strong>{''.join(links)}<a href="#sources">{c['sources']}</a></nav></div>'''
+<div class="article-layout"><article class="article-body">{''.join(sections)}<p><a class="button" href="{esc(a['facebook_url'])}">{facebook_label}</a> <a class="button" href="{INSTAGRAM_URL}">{c['instagram']}</a></p><section class="sources" id="sources"><h2>{c['sources']}</h2><ol>{sources}</ol></section><p class="corrections">{c['correction']} <a href="mailto:hello@unitedforsitges.com">hello@unitedforsitges.com</a>.</p><p><a class="back" href="{listing_path('ca' if lang=='ca' else 'en')}">{c['back']}</a></p></article><nav class="reading-nav" aria-label="{c['contents']}"><strong>{c['contents']}</strong>{''.join(links)}<a href="#sources">{c['sources']}</a></nav></div>'''
             outputs[paths[lang]+"index.html"]=render_page(lang,t["title"],t["summary"],body,paths,t["image"],a)
     for path, content in outputs.items():
         dest=ROOT/path.lstrip('/')

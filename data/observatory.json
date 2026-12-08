@@ -840,6 +840,237 @@
           }
         ]
       }
+    },
+    {
+      "id": "sitges-update-2026-12-08",
+      "status": "published",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "title": "Acords de la Junta de Govern Local",
+          "url": "https://www.sitges.cat/actualitat/noticies/acords-de-la-junta-de-govern-local-1796638857.09",
+          "date": "2026-12-07",
+          "publisher": "Ajuntament de Sitges"
+        },
+        {
+          "title": "Expedient 1379-000030-003633/2026",
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e082e32a-692f-4b02-9e8a-0f79d15eeac2/300926919",
+          "date": "2026-11-05",
+          "publisher": "Contractació Pública de Catalunya"
+        },
+        {
+          "title": "Aprovació definitiva del projecte",
+          "url": "https://bop.diba.cat/anunci/3907461/aprovacio-definitiva-del-projecte-executiu-de-la-nova-estacio-de-bus-interurba-i-turistic-de-sitges-al-parc-de-can-robert-ajuntament-de-sitges",
+          "date": "2026-03-06",
+          "publisher": "BOPB"
+        },
+        {
+          "title": "Obra pública a Sitges (consulta)",
+          "url": "https://www.sitges.cat/serveis/urbanisme/obra-publica",
+          "date": "2026-12-08",
+          "publisher": "Ajuntament de Sitges"
+        }
+      ],
+      "en": {
+        "slug": "sitges-update-2026-12-08",
+        "title": "Can Robert bus station and municipal translations",
+        "summary": "Two decisions from Sitges Town Council on 7 December, and what they could mean for you.",
+        "category": "Local services",
+        "image": "/observatory/assets/sitges-update-2026-12-08.webp",
+        "image_alt": "Can Robert bus station and municipal translations",
+        "sections": [
+          {
+            "label": "Sitges Observatory",
+            "title": "Can Robert: where will you catch your bus?",
+            "paragraphs": [
+              "On 7 December, the local executive board approved awarding the works contract for a new interurban bus station and parking for private coaches at Parc de Can Robert. The executive project received final approval earlier in 2026. The procurement reference is 1379-000030-003633/2026.",
+              "The council’s public works page lists a project budget of €1,057,640.30 and an expected completion date of December 2026. The final contract price, contractor and updated works timetable still need to be verified against the award documents.",
+              "If you use interurban buses, look for the routes that will move, temporary stops during construction and step-free access to the platforms."
+            ]
+          },
+          {
+            "label": "Sitges Observatory",
+            "title": "Municipal translations: what help can residents access?",
+            "paragraphs": [
+              "The board also approved the second and final extension of the existing translation contract. The decision summary does not identify the languages, departments or documents covered, or say whether residents can request help directly.",
+              "If a council form or deadline is hard to understand, those details matter. The next step is to check the contract scope, how to access any available help and what happens after this extension."
+            ]
+          }
+        ]
+      },
+      "ca": {
+        "slug": "actualitat-sitges-2026-12-08",
+        "title": "Can Robert i el servei municipal de traduccions",
+        "summary": "Dos acords del 7 de desembre i què poden significar per al veïnat.",
+        "category": "Serveis locals",
+        "image": "/share-card-bilingual.jpg",
+        "image_alt": "Can Robert i el servei municipal de traduccions",
+        "sections": [
+          {
+            "label": "Observatori de Sitges",
+            "title": "Can Robert: on agafaràs l’autobús?",
+            "paragraphs": [
+              "El 7 de desembre, la Junta de Govern Local va aprovar l’adjudicació de les obres d’una nova estació d’autobusos interurbans i un aparcament per a autocars privats al parc de Can Robert. El projecte executiu ja s’havia aprovat definitivament el 2026. El número d’expedient és 1379-000030-003633/2026.",
+              "El web municipal d’obra pública indica un pressupost de projecte d’1.057.640,30 € i una previsió de finalització el desembre de 2026. Cal verificar l’import adjudicat, l’empresa i el calendari actualitzat.",
+              "Si fas servir el bus interurbà, t’interessa saber quines línies canviaran de parada, on s’aturaran durant les obres i com s’accedirà a les andanes sense graons."
+            ]
+          },
+          {
+            "label": "Observatori de Sitges",
+            "title": "Traduccions: a quina ajuda pot accedir el veïnat?",
+            "paragraphs": [
+              "La Junta també va aprovar la segona i última pròrroga del contracte de traduccions. El resum municipal no indica quines llengües, oficines o documents cobreix, ni si els residents poden demanar ajuda directament.",
+              "Si et costa entendre un formulari o un termini municipal, aquests detalls importen. El pas següent és consultar l’abast del contracte, com es pot accedir al servei i què passarà després de la pròrroga."
+            ]
+          }
+        ]
+      },
+      "es": {
+        "slug": "actualidad-sitges-2026-12-08",
+        "title": "Can Robert y el servicio municipal de traducción",
+        "summary": "Dos acuerdos del 7 de diciembre y qué pueden significar para los vecinos.",
+        "category": "Servicios locales",
+        "image": "/share-card-bilingual.jpg",
+        "image_alt": "Can Robert y el servicio municipal de traducción",
+        "sections": [
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Can Robert: ¿dónde cogerás el autobús?",
+            "paragraphs": [
+              "El 7 de diciembre, la Junta de Gobierno Local aprobó la adjudicación de las obras de una nueva estación de autobuses interurbanos y un aparcamiento para autocares privados en el parque de Can Robert. El proyecto ejecutivo ya se había aprobado definitivamente en 2026. El expediente es el 1379-000030-003633/2026.",
+              "La página municipal de obra pública indica un presupuesto de proyecto de 1.057.640,30 € y una previsión de finalización en diciembre de 2026. Quedan por verificar el importe adjudicado, la empresa y el calendario actualizado.",
+              "Si usas el autobús interurbano, te interesa saber qué líneas cambiarán de parada, dónde pararán durante las obras y cómo se accederá a los andenes sin escalones."
+            ]
+          },
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Traducción: ¿a qué ayuda pueden acceder los vecinos?",
+            "paragraphs": [
+              "La Junta también aprobó la segunda y última prórroga del contrato de traducción. El resumen municipal no especifica los idiomas, las oficinas o los documentos cubiertos, ni si los vecinos pueden pedir ayuda directamente.",
+              "Si te cuesta entender un formulario o un plazo municipal, esos detalles importan. El siguiente paso es comprobar el alcance del contrato, cómo acceder al servicio y qué ocurrirá tras la prórroga."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "garraf-quarries",
+      "status": "published",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "title": "Posició municipal sobre les pedreres del Garraf",
+          "url": "https://www.sitges.cat/actualitat/noticies/el-govern-municipal-presentara-una-mocio-al-ple-per-mostrar-el-seu-rebuig-a-la-renovacio-de-les-concessions-de-les-pedreres-del-garraf",
+          "date": "2026-05-29",
+          "publisher": "Ajuntament de Sitges"
+        },
+        {
+          "title": "Les pedreres de Garraf estudien allargar l’explotació",
+          "url": "https://www.3cat.cat/3catinfo/les-pedreres-de-garraf-estudien-allargar-lexplotacio-malgrat-el-rebuig-dels-veins/noticia/3417350/",
+          "date": "2026-07-15",
+          "publisher": "3CatInfo"
+        }
+      ],
+      "en": {
+        "slug": "garraf-quarries",
+        "title": "What could happen to the Garraf quarries after 2029?",
+        "summary": "Why extraction beyond 2029 is debated, what the council and industry have said, and which records can settle the open questions.",
+        "category": "Environment and neighbourhoods",
+        "image": "/share-card-bilingual.jpg",
+        "image_alt": "What could happen to the Garraf quarries after 2029?",
+        "sections": [
+          {
+            "label": "Sitges Observatory",
+            "title": "Why 2029 matters",
+            "paragraphs": [
+              "Garraf is a village within the municipality of Sitges. Three quarries surround it, and the council cites 2029 as the expiry year of the current concessions. Continuing extraction beyond that date is the issue under discussion."
+            ]
+          },
+          {
+            "label": "Sitges Observatory",
+            "title": "What residents, industry and the council have said",
+            "paragraphs": [
+              "In May the council reported that Ciment Català had told residents it wanted extraction to continue beyond 2029. Residents at that meeting opposed the prospect, citing environmental, landscape and quality-of-life concerns. Mayor Aurora Carbonell backed their position and said she would bring a motion to the council.",
+              "We have the council’s May statement. A later municipal act, any formal renewal applications and any decision by the Generalitat remain to be verified."
+            ]
+          },
+          {
+            "label": "Sitges Observatory",
+            "title": "Why it matters to you",
+            "paragraphs": [
+              "For people living or travelling through Garraf, the practical questions are truck routes, blasting, dust and noise monitoring, and how the land would be restored. The documents to look for are the municipal motion, each concession file, environmental assessments and any public consultation notices."
+            ]
+          }
+        ]
+      },
+      "ca": {
+        "slug": "pedreres-del-garraf",
+        "title": "Què pot passar amb les pedreres del Garraf després del 2029?",
+        "summary": "Per què es debat la continuïtat de l’extracció, què han dit l’Ajuntament i el sector i quins documents cal consultar.",
+        "category": "Medi ambient i barris",
+        "image": "/share-card-bilingual.jpg",
+        "image_alt": "Què pot passar amb les pedreres del Garraf després del 2029?",
+        "sections": [
+          {
+            "label": "Observatori de Sitges",
+            "title": "Per què importa el 2029",
+            "paragraphs": [
+              "El poble de Garraf forma part del municipi de Sitges i té tres pedreres al voltant. L’Ajuntament assenyala el 2029 com l’any de venciment de les concessions actuals. El debat és si l’activitat extractiva continuarà més enllà d’aquell any."
+            ]
+          },
+          {
+            "label": "Observatori de Sitges",
+            "title": "Què han dit el veïnat, el sector i l’Ajuntament",
+            "paragraphs": [
+              "Al maig, l’Ajuntament va informar que Ciment Català havia comunicat al veïnat la voluntat de continuar l’extracció després del 2029. Els veïns presents s’hi van oposar pels efectes sobre el medi, el paisatge i la qualitat de vida. L’alcaldessa Aurora Carbonell els va donar suport i va anunciar una moció.",
+              "Disposem del comunicat municipal de maig. Queda per verificar l’acord municipal posterior, si s’han presentat sol·licituds formals de pròrroga i si la Generalitat ha resolt cap expedient."
+            ]
+          },
+          {
+            "label": "Observatori de Sitges",
+            "title": "Per què t’importa",
+            "paragraphs": [
+              "Si vius a Garraf o hi passes sovint, les preguntes concretes són per on circulen els camions, com es controlen la pols, el soroll i les voladures, i com es restaurarien els terrenys. Cal consultar la moció, l’expedient de cada concessió, les avaluacions ambientals i els anuncis d’informació pública que es publiquin."
+            ]
+          }
+        ]
+      },
+      "es": {
+        "slug": "canteras-del-garraf",
+        "title": "¿Qué puede pasar con las canteras de Garraf después de 2029?",
+        "summary": "Por qué se debate la continuidad de la extracción, qué han dicho el Ayuntamiento y el sector y qué documentos conviene consultar.",
+        "category": "Medio ambiente y barrios",
+        "image": "/share-card-bilingual.jpg",
+        "image_alt": "¿Qué puede pasar con las canteras de Garraf después de 2029?",
+        "sections": [
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Por qué importa 2029",
+            "paragraphs": [
+              "El pueblo de Garraf forma parte del municipio de Sitges y tiene tres canteras en sus inmediaciones. El Ayuntamiento señala 2029 como el año de vencimiento de las concesiones actuales. El debate es si la extracción continuará después."
+            ]
+          },
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Qué han dicho los vecinos, el sector y el Ayuntamiento",
+            "paragraphs": [
+              "En mayo, el Ayuntamiento informó de que Ciment Català había comunicado a los vecinos su voluntad de seguir extrayendo después de 2029. Los vecinos presentes se opusieron por el impacto ambiental, paisajístico y sobre la calidad de vida. La alcaldesa Aurora Carbonell los apoyó y anunció una moción.",
+              "Disponemos del comunicado municipal de mayo. Queda por verificar el acuerdo municipal posterior, si se han presentado solicitudes formales de prórroga y si la Generalitat ha resuelto algún expediente."
+            ]
+          },
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Por qué te importa",
+            "paragraphs": [
+              "Si vives en Garraf o pasas por allí a menudo, las preguntas concretas son por dónde circulan los camiones, cómo se controlan el polvo, el ruido y las voladuras, y cómo se restaurarían los terrenos. Conviene consultar la moción, el expediente de cada concesión, las evaluaciones ambientales y los anuncios de información pública que se publiquen."
+            ]
+          }
+        ]
+      }
     }
   ]
 }

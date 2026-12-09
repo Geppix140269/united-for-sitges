@@ -1071,6 +1071,261 @@
           }
         ]
       }
+    },
+    {
+      "id": "catalan-in-sitges-2026-12-09",
+      "status": "published",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Idescat",
+          "date": "2026-12-07",
+          "title": "Cens de població: coneixement del català, Sitges (percentatges, 1986 a 2011)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=6446&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat",
+          "date": "2026-12-07",
+          "title": "Cens de població: coneixement del català, Sitges (valors absoluts)",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=17&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat",
+          "date": "2026-12-07",
+          "title": "Coneixement del català, Garraf",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=6446&geo=com:17"
+        },
+        {
+          "publisher": "Idescat",
+          "date": "2026-12-07",
+          "title": "Coneixement del català, Catalunya",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=6446&geo=cat"
+        },
+        {
+          "publisher": "Idescat · INE",
+          "date": "2026-12-07",
+          "title": "Població per lloc de naixement, Sitges",
+          "url": "https://www.idescat.cat/pub/?id=censph&n=12&geo=mun:082704"
+        },
+        {
+          "publisher": "Idescat · Generalitat de Catalunya",
+          "date": "2026-12-07",
+          "title": "Enquesta d'usos lingüístics de la població 2023: resultats territorials",
+          "url": "https://idescat.cat/novetats/?id=5382"
+        },
+        {
+          "publisher": "Idescat · Generalitat de Catalunya",
+          "date": "2026-12-07",
+          "title": "Enquesta d'usos lingüístics de la població (EULP)",
+          "url": "https://www.idescat.cat/pub/?id=eulp"
+        },
+        {
+          "publisher": "Consorci per a la Normalització Lingüística",
+          "date": "2026-12-07",
+          "title": "CNL de l'Alt Penedès i el Garraf, Memòria 2025",
+          "url": "https://www.cpnl.cat/media/upload/pdf/2025.Mem%C3%B2ria%20CNL%20Alt%20Pened%C3%A8s-Garraf_1783582551.pdf"
+        },
+        {
+          "publisher": "Consorci per a la Normalització Lingüística",
+          "date": "2026-12-07",
+          "title": "Enquesta d'usos lingüístics 2023: síntesi",
+          "url": "https://www.cpnl.cat/media/upload/pdf/EULP2023_1780413379.pdf"
+        },
+        {
+          "publisher": "Generalitat de Catalunya",
+          "date": "2026-12-07",
+          "title": "#català947: la llengua catalana als municipis de Catalunya, Sitges",
+          "url": "https://documents.dadesobertes.gencat.cat/catala947/docs/082704.pdf"
+        }
+      ],
+      "en": {
+        "slug": "catalan-in-sitges",
+        "title": "Catalan in Sitges: more speakers, a smaller share, and a number nobody measures",
+        "summary": "What thirty years of public data say about knowledge and use of Catalan in Sitges, and what they cannot say.",
+        "category": "Language",
+        "byline": "United for Sitges research",
+        "image": "/observatory/assets/catalan-en.webp",
+        "image_alt": "Catalan in Sitges: 19,409 residents could speak Catalan in 2011, 71.4% of the population.",
+        "sections": [
+          {
+            "title": "More speakers, a smaller share",
+            "label": "The data",
+            "paragraphs": [
+              "Between 1991 and 2011 the number of Sitges residents who could speak Catalan doubled, from 9,461 to 19,409. Over the same years the town grew fast, mostly through people arriving from abroad. So the share went the other way: 78.5% of residents could speak Catalan in 2001, and 71.4% in 2011.",
+              {
+                "figure": "/observatory/assets/catalan/en-share.svg",
+                "caption": "Idescat, language census 1986 to 2011 (population aged 2+) and population by place of birth 1986 to 2025. The 2021 census publishes language data only for municipalities of 50,000 or more."
+              },
+              "Until 2001 Sitges had, in proportion, more Catalan speakers than the Garraf and than Catalonia as a whole. By 2011 it was below both."
+            ],
+            "nav": "More speakers, a smaller share"
+          },
+          {
+            "title": "No figure since 2011",
+            "label": "The data",
+            "paragraphs": [
+              "What has happened since? For Sitges, nobody knows. 2011 is the last official figure for the town. The 2021 census publishes language data only for municipalities of 50,000 people or more.",
+              "Meanwhile the town kept changing. In 1996, 8.7% of residents had been born abroad. In 2025 it was 35%, against 23.6% in the Garraf and 25.1% in Catalonia.",
+              {
+                "figure": "/observatory/assets/catalan/en-born.svg",
+                "caption": "Idescat, population by place of birth, 1 January 2025."
+              }
+            ],
+            "nav": "No figure since 2011"
+          },
+          {
+            "title": "Knowing is not using",
+            "label": "The data",
+            "paragraphs": [
+              "Knowing a language is not the same as using it. Day-to-day use of Catalan has never been measured in Sitges. The nearest figure is for the wider Penedès area, which includes the Garraf. In 2023, 34.6% of people aged 15 and over there said Catalan alone was their usual language, about 4 points less than in 2018, a drop close to the survey's margin of error. Across Catalonia the figure went from 46% in 2003 to 32.6% in 2023."
+            ],
+            "nav": "Knowing is not using"
+          },
+          {
+            "title": "Signals the other way",
+            "label": "The data",
+            "paragraphs": [
+              "Two signals point the other way. Demand: in 2025 the Oficina de Català de Sitges had 270 enrolments in 13 courses, and more than 8 in 10 learners were born abroad. Transmission: in the Penedès, more parents speak only Catalan with their children (39.1%) than spoke only Catalan with their own mother (28.4%)."
+            ],
+            "nav": "Signals the other way"
+          },
+          {
+            "title": "A number worth measuring",
+            "label": "Our analysis",
+            "paragraphs": [
+              "The story is not \"Catalan is disappearing from Sitges\". In 2011 more residents could speak it than in any earlier count, newcomers are learning it, and families who use it are passing it on. But the town has grown faster than the language has spread, and the one number that would tell us how much Catalan is actually spoken here does not exist. The first step would be to measure it.",
+              "Want to learn or practise? The Oficina de Català de Sitges (CPNL) runs courses and the Voluntariat per la llengua language-exchange pairs."
+            ],
+            "nav": "A number worth measuring"
+          }
+        ]
+      },
+      "ca": {
+        "slug": "catala-a-sitges",
+        "title": "El català a Sitges: més parlants, menys pes i una xifra que ningú no mesura",
+        "summary": "Què diuen trenta anys de dades públiques sobre el coneixement i l'ús del català a Sitges, i què no poden dir.",
+        "category": "Llengua",
+        "byline": "Recerca de United for Sitges",
+        "image": "/observatory/assets/catalan-ca.webp",
+        "image_alt": "El català a Sitges: 19.409 residents sabien parlar català el 2011, el 71,4% de la població.",
+        "sections": [
+          {
+            "title": "Més parlants, menys pes",
+            "label": "Les dades",
+            "paragraphs": [
+              "Entre el 1991 i el 2011, el nombre de residents de Sitges que sabien parlar català es va doblar, de 9.461 a 19.409. En aquells mateixos anys el poble va créixer de pressa, sobretot amb persones arribades de l'estranger. Per això el percentatge va anar en sentit contrari: el 2001 el 78,5% dels residents sabia parlar català, i el 2011, el 71,4%.",
+              {
+                "figure": "/observatory/assets/catalan/ca-share.svg",
+                "caption": "Idescat, cens lingüístic 1986 a 2011 (població de 2 anys o més) i població per lloc de naixement 1986 a 2025. El cens del 2021 només publica dades de llengua dels municipis de 50.000 habitants o més."
+              },
+              "Fins al 2001 Sitges tenia, en proporció, més parlants de català que el Garraf i que el conjunt de Catalunya. El 2011 ja era per sota de tots dos."
+            ],
+            "nav": "Més parlants, menys pes"
+          },
+          {
+            "title": "Cap xifra des del 2011",
+            "label": "Les dades",
+            "paragraphs": [
+              "Què ha passat des de llavors? Per a Sitges, ningú no ho sap. El 2011 és l'última xifra oficial del municipi. El cens del 2021 només publica dades de llengua dels municipis de 50.000 habitants o més.",
+              "Mentrestant, el poble ha continuat canviant. El 1996, el 8,7% dels residents havia nascut a l'estranger. El 2025 era el 35%, davant del 23,6% del Garraf i el 25,1% de Catalunya.",
+              {
+                "figure": "/observatory/assets/catalan/ca-born.svg",
+                "caption": "Idescat, població per lloc de naixement, 1 de gener de 2025."
+              }
+            ],
+            "nav": "Cap xifra des del 2011"
+          },
+          {
+            "title": "Saber no és fer servir",
+            "label": "Les dades",
+            "paragraphs": [
+              "Saber una llengua no és el mateix que fer-la servir. L'ús diari del català no s'ha mesurat mai a Sitges. La xifra més propera és la de l'àmbit del Penedès, que inclou el Garraf. El 2023, el 34,6% de la població de 15 anys o més hi declarava el català, sol, com a llengua habitual, uns 4 punts menys que el 2018, una baixada a prop del marge d'error de l'enquesta. A tot Catalunya la xifra va passar del 46% el 2003 al 32,6% el 2023."
+            ],
+            "nav": "Saber no és fer servir"
+          },
+          {
+            "title": "Senyals en l'altra direcció",
+            "label": "Les dades",
+            "paragraphs": [
+              "Dos senyals van en l'altra direcció. La demanda: el 2025 l'Oficina de Català de Sitges va tenir 270 inscripcions en 13 cursos, i més de 8 de cada 10 alumnes havien nascut a l'estranger. La transmissió: al Penedès, hi ha més pares i mares que parlen només en català amb els fills (39,1%) que no pas persones que parlaven només en català amb la mare (28,4%)."
+            ],
+            "nav": "Senyals en l'altra direcció"
+          },
+          {
+            "title": "Una xifra que cal mesurar",
+            "label": "La nostra anàlisi",
+            "paragraphs": [
+              "La història no és que \"el català desapareix de Sitges\". El 2011 el sabien parlar més residents que en cap recompte anterior, els nouvinguts l'aprenen i les famílies que l'usen el transmeten. Però el poble ha crescut més de pressa que no pas s'ha estès la llengua, i la xifra que ens diria quant català es parla realment aquí no existeix. El primer pas seria mesurar-ho.",
+              "Vols aprendre'l o practicar-lo? L'Oficina de Català de Sitges (CPNL) fa cursos i organitza parelles del Voluntariat per la llengua."
+            ],
+            "nav": "Una xifra que cal mesurar"
+          }
+        ]
+      },
+      "es": {
+        "slug": "catalan-en-sitges",
+        "title": "El catalán en Sitges: más hablantes, menos peso y una cifra que nadie mide",
+        "summary": "Qué dicen treinta años de datos públicos sobre el conocimiento y el uso del catalán en Sitges, y qué no pueden decir.",
+        "category": "Lengua",
+        "byline": "Investigación de United for Sitges",
+        "image": "/observatory/assets/catalan-es.webp",
+        "image_alt": "El catalán en Sitges: 19.409 residentes sabían hablar catalán en 2011, el 71,4% de la población.",
+        "sections": [
+          {
+            "title": "Más hablantes, menos peso",
+            "label": "Los datos",
+            "paragraphs": [
+              "Entre 1991 y 2011, el número de residentes de Sitges que sabían hablar catalán se duplicó, de 9.461 a 19.409. En esos mismos años el pueblo creció deprisa, sobre todo con personas llegadas del extranjero. Por eso el porcentaje fue en sentido contrario: en 2001 el 78,5% de los residentes sabía hablar catalán, y en 2011, el 71,4%.",
+              {
+                "figure": "/observatory/assets/catalan/es-share.svg",
+                "caption": "Idescat, censo lingüístico 1986 a 2011 (población de 2 años o más) y población por lugar de nacimiento 1986 a 2025. El censo de 2021 solo publica datos de lengua de los municipios de 50.000 habitantes o más."
+              },
+              "Hasta 2001 Sitges tenía, en proporción, más hablantes de catalán que el Garraf y que el conjunto de Cataluña. En 2011 ya estaba por debajo de ambos."
+            ],
+            "nav": "Más hablantes, menos peso"
+          },
+          {
+            "title": "Ninguna cifra desde 2011",
+            "label": "Los datos",
+            "paragraphs": [
+              "¿Qué ha pasado desde entonces? Para Sitges, nadie lo sabe. 2011 es la última cifra oficial del municipio. El censo de 2021 solo publica datos de lengua de los municipios de 50.000 habitantes o más.",
+              "Mientras tanto, el pueblo ha seguido cambiando. En 1996, el 8,7% de los residentes había nacido en el extranjero. En 2025 era el 35%, frente al 23,6% del Garraf y el 25,1% de Cataluña.",
+              {
+                "figure": "/observatory/assets/catalan/es-born.svg",
+                "caption": "Idescat, población por lugar de nacimiento, 1 de enero de 2025."
+              }
+            ],
+            "nav": "Ninguna cifra desde 2011"
+          },
+          {
+            "title": "Saber no es usar",
+            "label": "Los datos",
+            "paragraphs": [
+              "Saber una lengua no es lo mismo que usarla. El uso diario del catalán nunca se ha medido en Sitges. La cifra más cercana es la del ámbito del Penedès, que incluye el Garraf. En 2023, el 34,6% de la población de 15 años o más declaraba allí el catalán, solo, como lengua habitual, unos 4 puntos menos que en 2018, una bajada cercana al margen de error de la encuesta. En el conjunto de Cataluña la cifra pasó del 46% en 2003 al 32,6% en 2023."
+            ],
+            "nav": "Saber no es usar"
+          },
+          {
+            "title": "Señales en la otra dirección",
+            "label": "Los datos",
+            "paragraphs": [
+              "Dos señales van en la otra dirección. La demanda: en 2025 la Oficina de Català de Sitges tuvo 270 inscripciones en 13 cursos, y más de 8 de cada 10 alumnos habían nacido en el extranjero. La transmisión: en el Penedès hay más padres y madres que hablan solo en catalán con sus hijos (39,1%) que personas que hablaban solo en catalán con su madre (28,4%)."
+            ],
+            "nav": "Señales en la otra dirección"
+          },
+          {
+            "title": "Una cifra que hay que medir",
+            "label": "Nuestro análisis",
+            "paragraphs": [
+              "La historia no es que \"el catalán desaparece de Sitges\". En 2011 lo sabían hablar más residentes que en ningún recuento anterior, quienes llegan lo aprenden y las familias que lo usan lo transmiten. Pero el pueblo ha crecido más deprisa de lo que se ha extendido la lengua, y la cifra que nos diría cuánto catalán se habla realmente aquí no existe. El primer paso sería medirlo.",
+              "¿Quieres aprenderlo o practicarlo? La Oficina de Català de Sitges (CPNL) organiza cursos y parejas del Voluntariat per la llengua."
+            ],
+            "nav": "Una cifra que hay que medir"
+          }
+        ]
+      }
     }
   ]
 }

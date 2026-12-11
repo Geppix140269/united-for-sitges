@@ -1326,6 +1326,99 @@
           }
         ]
       }
+    },
+    {
+      "id": "hospitality-grants-2026",
+      "status": "published",
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Ajuntament de Sitges · Turisme",
+          "date": "2026-12-10",
+          "title": "Convocatòria oficial de subvencions de restauració i hostaleria (exp. 2243-000034-009932/2026)",
+          "url": "https://seu.sitges.cat/documentPublic/download/4513"
+        }
+      ],
+      "en": {
+        "slug": "hospitality-grants-2026",
+        "title": "Sitges sets aside €25,000 for hospitality grants",
+        "summary": "Which associations can apply, what the grants cover and what residents can look for when the awards are published.",
+        "category": "Local economy",
+        "image_alt": "United for Sitges graphic: Grants for hospitality associations. What it means for residents.",
+        "sections": [
+          {
+            "label": "Documented facts",
+            "title": "What the Town Hall approved",
+            "paragraphs": [
+              "Sitges’ Local Government Board approved a competitive grant call on 26 October. The Town Hall posted the notice on 10 December. The call has a total budget of €25,000, and a grant can cover up to 65% of a project’s eligible costs. The amount each association receives depends on the evaluation of its proposal.",
+              "Eligible applicants are registered associations representing restaurant and hospitality operators in Sitges. The grants cover eligible activities carried out in Sitges from 1 January to 31 December 2026, so an award may cover work that has already taken place."
+            ]
+          },
+          {
+            "label": "Attributed position",
+            "title": "What the Town Hall wants to achieve",
+            "paragraphs": [
+              "The municipal notice sets out aims including promoting local restaurants and hospitality, attracting and retaining customers, and strengthening the associations. It also calls for projects to encourage sustainability and social, economic and territorial cohesion."
+            ]
+          },
+          {
+            "label": "Our analysis",
+            "title": "What it means for residents",
+            "paragraphs": [
+              "When awards are announced, look for which activities the money supported, where and when they took place, and whether residents could take part. The results can show how public funding supports local businesses and what residents got from the projects. The published call sets out the rules. We have yet to verify the award decisions."
+            ]
+          },
+          {
+            "label": "Next steps",
+            "title": "Where to find the official information",
+            "paragraphs": [
+              "The notice gives applicants ten working days, counted from the day after publication in the provincial bulletin and the Town Hall noticeboard. The exact closing date remains to be verified against the provincial publication. Applications go through the Town Hall’s online procedures portal. The notice says the award decision will also be published in both places."
+            ]
+          }
+        ],
+        "image": "/observatory/assets/hospitality-grants-2026.png"
+      },
+      "ca": {
+        "slug": "subvencions-restauracio-hostaleria-2026",
+        "title": "Sitges destina 25.000 € a subvencions per a la restauració i l’hostaleria",
+        "summary": "Quines associacions s’hi poden presentar, què cobreixen els ajuts i en què es pot fixar el veïnat quan es publiqui la resolució.",
+        "category": "Economia local",
+        "image_alt": "Gràfica d’United for Sitges sobre els ajuts a les associacions de restauració i hostaleria.",
+        "sections": [
+          {
+            "label": "Fets documentats",
+            "title": "Què ha aprovat l’Ajuntament",
+            "paragraphs": [
+              "La Junta de Govern Local va aprovar la convocatòria en concurrència competitiva el 26 d’octubre. L’Ajuntament en va publicar l’edicte el 10 de desembre. La dotació total és de 25.000 € i cada ajut pot cobrir fins al 65% de les despeses subvencionables. L’import depèn de la puntuació del projecte.",
+              "S’hi poden presentar les associacions inscrites que representen els operadors de restauració i hostaleria de Sitges i compleixen els requisits. El període subvencionable va de l’1 de gener al 31 de desembre de 2026. Per tant, els ajuts poden cobrir activitats ja fetes a Sitges."
+            ]
+          },
+          {
+            "label": "Posició atribuïda",
+            "title": "Els objectius de l’Ajuntament",
+            "paragraphs": [
+              "L’edicte inclou entre els objectius impulsar la restauració i l’hostaleria locals, captar i fidelitzar clientela i reforçar les associacions. També demana que els projectes fomentin la sostenibilitat i la cohesió social, econòmica i territorial."
+            ]
+          },
+          {
+            "label": "La nostra anàlisi",
+            "title": "Què significa per al veïnat",
+            "paragraphs": [
+              "Quan es publiqui la resolució, valdrà la pena veure quines activitats han rebut finançament, on i quan s’han fet i si el veïnat hi ha pogut participar. Això permetrà valorar què ha aportat la despesa pública als negocis locals i al conjunt del municipi. Encara queda per comprovar la resolució dels ajuts."
+            ]
+          },
+          {
+            "label": "Proper pas",
+            "title": "On trobar la informació oficial",
+            "paragraphs": [
+              "L’edicte fixa deu dies hàbils per presentar sol·licituds, a comptar de l’endemà de la publicació al butlletí provincial i al tauler municipal. La data exacta de tancament queda pendent de comprovar al butlletí provincial. Les sol·licituds es tramiten per via electrònica. La resolució també es publicarà en aquests dos canals."
+            ]
+          }
+        ],
+        "image": "/observatory/assets/hospitality-grants-2026.png"
+      }
     }
   ]
 }

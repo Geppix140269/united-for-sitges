@@ -1,15 +1,15 @@
 # Research status and coverage report
 
-Last updated: 22 November 2026 (ERC programme and correspondence). Other parties and council composition retain their 13 November review dates. This file is the public research log. Update it with every change (see `UPDATE_GUIDE.md`).
+Last updated: 12 December 2026 (Fets per Sitges programme and correspondence). ERC retains its 22 November review date; other parties and council composition retain their 13 November review dates. This file is the public research log. Update it with every change (see `UPDATE_GUIDE.md`).
 
 ## 1. Summary
 
 - Organisations covered: the 13 candidatures of the 28 May 2023 election (official list, BOE-A-2023-18101).
-- Original 2023 programme documents located and verified: **2** (Sitges Grup Independent, Catalan and Spanish editions, and ERC Sitges; 3 files).
+- Original 2023 programme documents located and verified: **3** (Sitges Grup Independent, ERC Sitges and Fets per Sitges; 4 files).
 - Located but not verifiable from this environment: **0** (ERC access resolved on 22 November 2026).
-- No 2023 programme document located online: **11**.
+- No 2023 programme document located or supplied: **10**.
 - 2027 election programmes verified: **0**. No party had published one that could be found as of 13 November 2026.
-- Source-backed entries recorded: **104** (46 from programme documents, 58 from media reports, all labelled).
+- Source-backed entries recorded: **120** (62 from programme documents, 58 from media reports, all labelled).
 - Every excerpt was checked by script against the source text before publication.
 
 The comparison is **not comprehensive**. It is a verified starting point.
@@ -25,36 +25,36 @@ The comparison is **not comprehensive**. It is a verified starting point.
 | Verds en Comú Podem Sitges | not located | 0 | 9 | 9 |
 | Guanyem Sitges | not located | 0 | 8 | 8 |
 | VOX | not located | 0 | 3 | 3 |
-| Fets per Sitges | not located | 0 | 2 | 2 |
+| Fets per Sitges | verified (direct correspondence; U4S reference copy) | 16 | 2 | 18 |
 | Partit Popular | not located | 0 | 5 | 5 |
 | Valents | not located | 0 | 3 | 3 |
 | Solucions - El Partit de Tots | not located | 0 | 4 | 4 |
 | Ciutadans | not located | 0 | 5 | 5 |
 | Convergents per Sitges - Ara Pacte Local | not located | 0 | 3 | 3 |
-| **All** | 2 verified, 0 located but unverified, 11 not located | 46 | 58 | 104 |
+| **All** | 3 verified, 0 located but unverified, 10 not located | 62 | 58 | 120 |
 
-Why the numbers differ: verified 2023 programme documents are now catalogued for Sitges GI and ERC Sitges. The other parties remain covered by labelled local media reports. Coverage reflects both available sources and the selection recorded so far; it is not a ranking or a complete transcription.
+Why the numbers differ: verified 2023 programme documents are now catalogued for Sitges GI, ERC Sitges and Fets per Sitges. The other parties remain covered by labelled local media reports. Coverage reflects both available sources and the selection recorded so far; it is not a ranking or a complete transcription.
 
 ## 3. Coverage by subject
 
 | Category | Items tagged | Parties with at least one item |
 |---|---|---|
-| 01 Economic development | 6 | 5 |
-| 02 Urban planning and territory | 13 | 9 |
-| 03 Housing | 11 | 6 |
-| 04 Tourism | 7 | 4 |
-| 05 Public safety and local police | 18 | 10 |
-| 06 Mobility and transport | 9 | 6 |
-| 07 Environment and sustainability | 17 | 9 |
-| 08 Public services | 14 | 8 |
-| 09 Municipal finances | 8 | 4 |
-| 10 Governance and participation | 9 | 6 |
-| 11 International community and inclusion | 4 | 3 |
-| 12 Culture, heritage and identity | 8 | 4 |
-| 13 Education, youth and families | 6 | 5 |
-| 14 Health, social welfare and ageing | 5 | 3 |
+| 01 Economic development | 8 | 6 |
+| 02 Urban planning and territory | 14 | 10 |
+| 03 Housing | 12 | 7 |
+| 04 Tourism | 10 | 5 |
+| 05 Public safety and local police | 20 | 10 |
+| 06 Mobility and transport | 12 | 7 |
+| 07 Environment and sustainability | 20 | 10 |
+| 08 Public services | 17 | 8 |
+| 09 Municipal finances | 11 | 5 |
+| 10 Governance and participation | 11 | 6 |
+| 11 International community and inclusion | 5 | 4 |
+| 12 Culture, heritage and identity | 10 | 5 |
+| 13 Education, youth and families | 7 | 6 |
+| 14 Health, social welfare and ageing | 7 | 4 |
 | 15 Sports and recreation | 5 | 3 |
-| 16 Other local priorities | 2 | 2 |
+| 16 Other local priorities | 3 | 3 |
 
 Weakest subjects: 11 International community and inclusion, 14 Health and social welfare, 16 Other. Programme documents for more parties would be the main way to improve this.
 
@@ -100,3 +100,4 @@ Source difference noted on 22 November 2026: the 26 May 2023 media interview des
 | 2026-11-13 | First release: 13 organisations, 17 sources, 91 entries (33 programme, 58 media). 2027 programmes: none verified. |
 | 2026-11-13 | Corrections contact on the programme page changed to hello@unitedforsitges.com (project alias). |
 | 2026-11-22 | ERC programme confirmed by direct correspondence and official PDF accessed/reviewed (28 pages, SHA-256 catalogued). Added 13 historical programme proposals, retaining four media items under their original labels. Added dated confirmation and 2027 pending note in seven languages; updated coverage explanation and counts. No verified 2027 programme added. |
+| 2026-12-12 | Fets per Sitges supplied the 2023 programme directly (8 pages, hash recorded). Added 16 historical programme items, retaining 2 secondary reports. Original PDF linked as a U4S reference copy; 2027 remains not verified. |

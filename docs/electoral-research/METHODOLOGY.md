@@ -51,7 +51,7 @@ Each summary is an original, short editorial description in English. It must:
 - avoid loaded or emotive words, value judgements, endorsements and invented details;
 - not use em dashes (house style).
 
-A short verbatim excerpt in the original language (maximum 45 words) is stored in `excerpt_original` so readers can check the wording. Complete programmes are never reproduced; readers are linked to the original.
+A short verbatim excerpt in the original language (maximum 45 words) is stored in `excerpt_original` so readers can check the wording. Complete programmes are not transcribed in the comparison; readers are linked to the original document or a clearly identified reference copy supplied for the comparison.
 
 Every excerpt in the first release was checked by script against the text of the source (PDF page text or archived article text) on the page stated in `source_page`.
 
@@ -61,7 +61,7 @@ Programmes are long. The dataset records a representative selection of concrete,
 
 The same selection rules apply to every party. Parties with longer programmes may have more items recorded; this reflects the length of their documents, not editorial preference.
 
-In the first release only one party (Sitges Grup Independent) had a 2023 programme document that could be located and verified online, so it has more recorded items than parties covered only by media reports. The page states this next to the comparison. On 22 November 2026, the official ERC Sitges programme was also accessed and reviewed, adding an initial selection of 13 programme items. Coverage reflects the verified documents and the proposals recorded so far. It must never be balanced by removing verified evidence.
+In the first release only one party (Sitges Grup Independent) had a 2023 programme document that could be located and verified online, so it has more recorded items than parties covered only by media reports. The page states this next to the comparison. On 22 November 2026, the official ERC Sitges programme was also accessed and reviewed, adding an initial selection of 13 programme items. On 12 December 2026, Fets per Sitges supplied its eight-page 2023 programme, and 16 historical proposals were recorded. Coverage reflects the verified documents and the proposals recorded so far. It must never be balanced by removing verified evidence.
 
 ## 6. Neutral presentation
 
@@ -80,4 +80,4 @@ Parties, candidates and residents can send corrections to the project contact ad
 
 ## 9. Legal and copyright
 
-Programme documents are linked, not republished. Reference copies downloaded during research are kept outside the repository; their SHA-256 hashes are recorded in `data/programmes.json` so that the exact version consulted can be identified later.
+Programme documents are normally linked to their publisher, not republished. Reference copies downloaded during research are kept outside the repository; their SHA-256 hashes are recorded in `data/programmes.json` so that the exact version consulted can be identified later. On the organiser’s explicit instruction, the Fets per Sitges 2023 PDF supplied directly in response to our request for the public comparison is hosted unchanged as a clearly attributed reference copy. This does not imply a general permission to republish other documents. Private correspondence is not published.

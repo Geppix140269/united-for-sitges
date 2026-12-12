@@ -25,7 +25,7 @@ The comparison is **not comprehensive**. It is a verified starting point.
 | Verds en Comú Podem Sitges | not located | 0 | 9 | 9 |
 | Guanyem Sitges | not located | 0 | 8 | 8 |
 | VOX | not located | 0 | 3 | 3 |
-| Fets per Sitges | verified (direct correspondence; public PDF link pending) | 16 | 2 | 18 |
+| Fets per Sitges | verified (direct correspondence; U4S reference copy) | 16 | 2 | 18 |
 | Partit Popular | not located | 0 | 5 | 5 |
 | Valents | not located | 0 | 3 | 3 |
 | Solucions - El Partit de Tots | not located | 0 | 4 | 4 |
@@ -100,4 +100,4 @@ Source difference noted on 22 November 2026: the 26 May 2023 media interview des
 | 2026-11-13 | First release: 13 organisations, 17 sources, 91 entries (33 programme, 58 media). 2027 programmes: none verified. |
 | 2026-11-13 | Corrections contact on the programme page changed to hello@unitedforsitges.com (project alias). |
 | 2026-11-22 | ERC programme confirmed by direct correspondence and official PDF accessed/reviewed (28 pages, SHA-256 catalogued). Added 13 historical programme proposals, retaining four media items under their original labels. Added dated confirmation and 2027 pending note in seven languages; updated coverage explanation and counts. No verified 2027 programme added. |
-| 2026-12-12 | Fets per Sitges supplied the 2023 programme directly (8 pages, hash recorded). Added 16 historical programme items, retaining 2 secondary reports. Direct public PDF link pending; 2027 remains not verified. |
+| 2026-12-12 | Fets per Sitges supplied the 2023 programme directly (8 pages, hash recorded). Added 16 historical programme items, retaining 2 secondary reports. Original PDF linked as a U4S reference copy; 2027 remains not verified. |

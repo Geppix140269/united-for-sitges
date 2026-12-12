@@ -311,6 +311,22 @@
       "primary": false,
       "completeness": "partial",
       "notes_public": "News report of a 2023 campaign interview or programme presentation. Not a party document."
+    },
+    {
+      "id": "fets-2023-programme-ca",
+      "party_id": "fets",
+      "title": "Un repte, un programa 2023",
+      "election_year": 2023,
+      "document_type": "election_programme",
+      "publisher": "Fets per Sitges",
+      "url": "https://fetspersitges.cat/",
+      "language": "ca",
+      "pages": 8,
+      "date_verified": "2026-12-12",
+      "primary": true,
+      "completeness": "complete",
+      "sha256": "ba685eac3b8654c4f2e0cb31f81e65fcffae2d9857cf7764cc129980e96f3105",
+      "notes_public": "Original eight-page PDF supplied directly by Fets per Sitges on 12 December 2026. The link opens the party's official website, not the PDF; a direct public document link is pending. The 2023 document is historical, not a 2027 programme."
     }
   ]
 }

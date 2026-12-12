@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "meta": {
-    "last_reviewed": "2026-11-22",
+    "last_reviewed": "2026-12-12",
     "election_2023_date": "2023-05-28",
     "election_2027_date": "2027-05-23",
     "results_source": "Junta Electoral Central, Resolution of 5 July 2023 (BOE-A-2023-18101), BOE no. 187, 7 August 2023, p. 116996",
@@ -276,7 +276,7 @@
         "de": "1 Ratsmitglied(er). Nicht Teil des aktuellen Regierungsteams.",
         "nl": "1 raadslid/raadsleden. Geen deel van het huidige bestuur."
       },
-      "programme_2023_status": "not_located",
+      "programme_2023_status": "verified",
       "programme_2027_status": "not_verified",
       "website": "https://fetspersitges.cat/",
       "history_note": {
@@ -284,7 +284,16 @@
         "ca": "Va signar l'acord de govern de juny de 2023. El seu regidor va deixar l'equip de govern amb efectes del 30 de novembre de 2023.",
         "es": "Firmó el acuerdo de gobierno de junio de 2023. Su concejal dejó el equipo de gobierno con efectos del 30 de noviembre de 2023."
       },
-      "history_source_url": "https://canalblau.tv/2023/11/28/la-dimissio-de-nacho-rubi-deixa-el-govern-de-sitges-amb-3-partits/"
+      "history_source_url": "https://canalblau.tv/2023/11/28/la-dimissio-de-nacho-rubi-deixa-el-govern-de-sitges-amb-3-partits/",
+      "programme_2023_note": {
+        "en": "The party supplied its eight-page 2023 programme on 12 December 2026. Reviewed as historical evidence. Direct public PDF link pending.",
+        "ca": "El partit va facilitar el seu programa de 2023 de vuit pàgines el 12 de desembre de 2026. Revisat com a referència històrica. Enllaç públic directe al PDF pendent.",
+        "es": "El partido facilitó su programa de 2023 de ocho páginas el 12 de diciembre de 2026. Revisado como referencia histórica. Pendiente el enlace público directo al PDF.",
+        "it": "Il partito ha fornito il programma 2023 di otto pagine il 12 dicembre 2026. Verificato come riferimento storico. Link pubblico diretto al PDF in attesa.",
+        "fr": "Le parti a transmis son programme de 2023 de huit pages le 12 décembre 2026. Vérifié comme référence historique. Lien public direct vers le PDF en attente.",
+        "de": "Die Partei übermittelte ihr achtseitiges Programm von 2023 am 12. Dezember 2026. Als historische Quelle geprüft. Ein direkter öffentlicher PDF-Link steht noch aus.",
+        "nl": "De partij verstrekte haar acht pagina’s tellende programma van 2023 op 12 december 2026. Gecontroleerd als historische bron. Directe openbare PDF-link nog niet beschikbaar."
+      }
     },
     {
       "id": "pp",

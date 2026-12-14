@@ -327,6 +327,22 @@
       "completeness": "complete",
       "sha256": "ba685eac3b8654c4f2e0cb31f81e65fcffae2d9857cf7764cc129980e96f3105",
       "notes_public": "Original eight-page PDF supplied directly by Fets per Sitges on 12 December 2026. This is a reference copy hosted by United for Sitges, not a document published on the party website. Historical 2023 programme, not a 2027 programme."
+    },
+    {
+      "id": "junts-2023-programme-ca",
+      "party_id": "junts",
+      "title": "Programa 2023",
+      "election_year": 2023,
+      "document_type": "election_programme",
+      "publisher": "Junts per Sitges",
+      "url": "https://unitedforsitges.com/data/programmes/junts-per-sitges-2023.pdf",
+      "language": "ca",
+      "pages": 48,
+      "date_verified": "2026-12-14",
+      "primary": true,
+      "completeness": "complete",
+      "sha256": "1a7743b95ca886e650d6672e5b10ce2e01db271646aff3d1c9f57e2a5c608212",
+      "notes_public": "Original 48-page PDF supplied directly by Mònica Gallardo on 13 December 2026. PDF creation metadata: 15 May 2023; publication date not independently established. Unchanged reference copy hosted by United for Sitges. Historical 2023 programme, not a 2027 programme. An initial selection of proposals is indexed; consult the complete PDF for the full text."
     }
   ]
 }

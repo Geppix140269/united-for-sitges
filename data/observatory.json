@@ -959,7 +959,7 @@
       "id": "garraf-quarries",
       "status": "published",
       "published": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-14",
       "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
       "sources": [
         {
@@ -973,6 +973,12 @@
           "url": "https://www.3cat.cat/3catinfo/les-pedreres-de-garraf-estudien-allargar-lexplotacio-malgrat-el-rebuig-dels-veins/noticia/3417350/",
           "date": "2026-07-15",
           "publisher": "3CatInfo"
+        },
+        {
+          "title": "L’Ajuntament i el poble de Garraf fan un front comú per exigir el tancament de les pedreres l’any 2029",
+          "url": "https://www.sitges.cat/actualitat/noticies/l2019ajuntament-i-el-poble-de-garraf-fan-un-front-comu-per-exigir-el-tancament-de-les-pedreres-l2019any-2029",
+          "date": "2026-12-11",
+          "publisher": "Ajuntament de Sitges"
         }
       ],
       "en": {
@@ -992,10 +998,17 @@
           },
           {
             "label": "Sitges Observatory",
+            "title": "Update, 14 December 2026",
+            "paragraphs": [
+              "On 11 December the council and Garraf residents held the first meeting of a working commission for the closure of the quarries. The council’s stated position, backed by a government motion approved unanimously by the plenary, is that extraction must end when the current permits expire on 26 April 2029, and it opposes any renewal."
+            ]
+          },
+          {
+            "label": "Sitges Observatory",
             "title": "What residents, industry and the council have said",
             "paragraphs": [
               "In May the council reported that Ciment Català had told residents it wanted extraction to continue beyond 2029. Residents at that meeting opposed the prospect, citing environmental, landscape and quality-of-life concerns. Mayor Aurora Carbonell backed their position and said she would bring a motion to the council.",
-              "We have the council’s May statement. A later municipal act, any formal renewal applications and any decision by the Generalitat remain to be verified."
+              "We have the council’s May and December statements. The plenary motion text, any formal renewal applications and any decision by the Generalitat remain to be verified."
             ]
           },
           {
@@ -1024,10 +1037,17 @@
           },
           {
             "label": "Observatori de Sitges",
+            "title": "Actualització, 14 de desembre de 2026",
+            "paragraphs": [
+              "L’11 de desembre l’Ajuntament i el veïnat de Garraf van fer la primera reunió de la comissió de treball pel tancament de les pedreres. La posició municipal, recollida en una moció del govern aprovada per unanimitat al Ple, és que l’activitat extractiva ha d’acabar quan vencin els permisos actuals, el 26 d’abril de 2029, i rebutja qualsevol renovació."
+            ]
+          },
+          {
+            "label": "Observatori de Sitges",
             "title": "Què han dit el veïnat, el sector i l’Ajuntament",
             "paragraphs": [
               "Al maig, l’Ajuntament va informar que Ciment Català havia comunicat al veïnat la voluntat de continuar l’extracció després del 2029. Els veïns presents s’hi van oposar pels efectes sobre el medi, el paisatge i la qualitat de vida. L’alcaldessa Aurora Carbonell els va donar suport i va anunciar una moció.",
-              "Disposem del comunicat municipal de maig. Queda per verificar l’acord municipal posterior, si s’han presentat sol·licituds formals de pròrroga i si la Generalitat ha resolt cap expedient."
+              "Disposem dels comunicats municipals de maig i de desembre. Queda per verificar el text de la moció, si s’han presentat sol·licituds formals de pròrroga i si la Generalitat ha resolt cap expedient."
             ]
           },
           {
@@ -1056,10 +1076,17 @@
           },
           {
             "label": "Observatorio de Sitges",
+            "title": "Actualización, 14 de diciembre de 2026",
+            "paragraphs": [
+              "El 11 de diciembre el Ayuntamiento y los vecinos de Garraf celebraron la primera reunión de la comisión de trabajo por el cierre de las canteras. La posición municipal, recogida en una moción del gobierno aprobada por unanimidad en el Pleno, es que la extracción debe terminar cuando venzan los permisos actuales, el 26 de abril de 2029, y rechaza cualquier renovación."
+            ]
+          },
+          {
+            "label": "Observatorio de Sitges",
             "title": "Qué han dicho los vecinos, el sector y el Ayuntamiento",
             "paragraphs": [
               "En mayo, el Ayuntamiento informó de que Ciment Català había comunicado a los vecinos su voluntad de seguir extrayendo después de 2029. Los vecinos presentes se opusieron por el impacto ambiental, paisajístico y sobre la calidad de vida. La alcaldesa Aurora Carbonell los apoyó y anunció una moción.",
-              "Disponemos del comunicado municipal de mayo. Queda por verificar el acuerdo municipal posterior, si se han presentado solicitudes formales de prórroga y si la Generalitat ha resuelto algún expediente."
+              "Disponemos de los comunicados municipales de mayo y diciembre. Queda por verificar el texto de la moción, si se han presentado solicitudes formales de prórroga y si la Generalitat ha resuelto algún expediente."
             ]
           },
           {
@@ -1418,6 +1445,147 @@
           }
         ],
         "image": "/observatory/assets/hospitality-grants-2026.png"
+      }
+    },
+    {
+      "id": "sitges-update-2026-12-14",
+      "status": "published",
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "title": "Sitges reorganitza el servei d’autobusos per garantir el servei alternatiu als talls de tren",
+          "url": "https://www.sitges.cat/serveis/mobilitat/actualitat/noticies/sitges-reorganitza-el-servei-d2019autobusos-per-garantir-el-servei-alternatiu-als-talls-de-tren",
+          "date": "2026-12-10",
+          "publisher": "Ajuntament de Sitges"
+        },
+        {
+          "title": "L’Ajuntament i el poble de Garraf fan un front comú per exigir el tancament de les pedreres l’any 2029",
+          "url": "https://www.sitges.cat/actualitat/noticies/l2019ajuntament-i-el-poble-de-garraf-fan-un-front-comu-per-exigir-el-tancament-de-les-pedreres-l2019any-2029",
+          "date": "2026-12-11",
+          "publisher": "Ajuntament de Sitges"
+        },
+        {
+          "title": "L’Ajuntament fa el manteniment de les franges de protecció contra incendis a Quintmar, la Llevantina i Montgavina",
+          "url": "https://www.sitges.cat/actualitat/noticies/l2019ajuntament-fa-el-manteniment-de-les-franges-de-proteccio-contra-incendis-a-quintmar-la-llevantina-i-montgavina",
+          "date": "2026-12-10",
+          "publisher": "Ajuntament de Sitges"
+        }
+      ],
+      "en": {
+        "slug": "sitges-update-2026-12-14",
+        "title": "No trains to Gavà, Garraf quarries and fire breaks",
+        "summary": "Three updates for Sitges residents from 10 and 11 December, and what they mean for you.",
+        "category": "Local services",
+        "image": "/observatory/assets/sitges-update-2026-12-14.webp",
+        "image_alt": "The Daily Observatory, 14 December 2026: rail cut, Garraf quarries and fire breaks",
+        "sections": [
+          {
+            "label": "Sitges Observatory",
+            "title": "No trains between Sitges and Gavà, 15 to 21 December",
+            "paragraphs": [
+              "Because of track works at Castelldefels station, Rodalies trains will not run between Vilanova i la Geltrú and Gavà from Tuesday 15 to Monday 21 December. Renfe is running replacement buses: a minibus every 30 minutes from Sitges to Gavà, stopping at Garraf, Platja de Castelldefels and Castelldefels, and two bus routes every 20 minutes from Vilanova to El Prat de Llobregat that stop in Sitges.",
+              "The council has reorganised the bus stop on Passeig de Vilafranca, at Can Robert, so the replacement buses can pick up passengers in Sitges. Parking at the Garraf station square is also affected on the same dates.",
+              "If you commute to Barcelona or the airport, allow extra time and check bus times on rodalies.gencat.cat before you travel. The council’s notice does not give first and last bus times."
+            ],
+            "nav": "Rail cut 15 to 21 Dec"
+          },
+          {
+            "label": "Sitges Observatory",
+            "title": "Garraf quarries: the council backs closure in 2029",
+            "paragraphs": [
+              "On Friday 11 December the council and Garraf residents held the first meeting of a working commission for the closure of the Garraf quarries, with the mayor, councillors, council staff, residents’ representatives and environmental groups.",
+              "The council’s position, set out in a government motion approved unanimously by the plenary, is that extraction must end when the current permits expire on 26 April 2029, and it opposes any renewal. No public consultation or formal step on the permits has been announced. We have updated our Garraf quarries explainer with this status."
+            ],
+            "nav": "Garraf quarries"
+          },
+          {
+            "label": "Sitges Observatory",
+            "title": "Fire-break clearing in Quintmar, La Llevantina and Montgavina",
+            "paragraphs": [
+              "The council is maintaining the fire-protection strips around Quintmar, La Llevantina and Montgavina between December 2026 and February 2027. Under Parc del Garraf rules the work must be finished by 28 February.",
+              "The council says keeping these strips clear is a legal obligation for the residential areas, and that it is acting because the communities have found it hard to organise the work themselves. Garraf II and Rat Penat are due in 2027. The notice does not say who will bear the cost. Questions: Atenció Ciutadana on 010 or the town hall on 938 11 76 00."
+            ],
+            "nav": "Fire breaks"
+          }
+        ]
+      },
+      "ca": {
+        "slug": "actualitat-sitges-2026-12-14",
+        "title": "Sense trens fins a Gavà, pedreres del Garraf i franges contra incendis",
+        "summary": "Tres novetats del 10 i l’11 de desembre i què signifiquen per al veïnat.",
+        "category": "Serveis locals",
+        "image": "/observatory/assets/sitges-update-2026-12-14.webp",
+        "image_alt": "The Daily Observatory, 14 de desembre de 2026",
+        "sections": [
+          {
+            "label": "Observatori de Sitges",
+            "title": "Sense trens entre Sitges i Gavà del 15 al 21 de desembre",
+            "paragraphs": [
+              "Per obres a l’estació de Castelldefels, Rodalies no circularà entre Vilanova i la Geltrú i Gavà des del dimarts 15 fins al dilluns 21 de desembre. Renfe ofereix autobusos alternatius: un minibús cada 30 minuts de Sitges a Gavà, amb parades a Garraf, Platja de Castelldefels i Castelldefels, i dues línies cada 20 minuts de Vilanova al Prat de Llobregat amb parada a Sitges.",
+              "L’Ajuntament ha reorganitzat la parada del Passeig de Vilafranca, a l’altura de Can Robert, perquè els autobusos alternatius recullin passatgers a Sitges. L’aparcament de la plaça de l’estació de Garraf també queda afectat aquests dies.",
+              "Si viatges a Barcelona o a l’aeroport, preveu més temps i consulta els horaris a rodalies.gencat.cat abans de sortir. L’avís municipal no indica el primer i l’últim autobús."
+            ],
+            "nav": "Tall de tren 15-21 des."
+          },
+          {
+            "label": "Observatori de Sitges",
+            "title": "Pedreres del Garraf: l’Ajuntament defensa el tancament el 2029",
+            "paragraphs": [
+              "El divendres 11 de desembre l’Ajuntament i el veïnat de Garraf van fer la primera reunió de la comissió de treball pel tancament de les pedreres, amb l’alcaldessa, regidors, personal tècnic, representants veïnals i entitats ambientals.",
+              "La posició municipal, recollida en una moció del govern aprovada per unanimitat al Ple, és que l’activitat extractiva ha d’acabar quan vencin els permisos actuals, el 26 d’abril de 2029, i rebutja qualsevol renovació. No s’ha anunciat cap consulta pública ni cap tràmit formal sobre els permisos. Hem actualitzat el nostre article sobre les pedreres amb aquesta situació."
+            ],
+            "nav": "Pedreres del Garraf"
+          },
+          {
+            "label": "Observatori de Sitges",
+            "title": "Franges contra incendis a Quintmar, la Llevantina i Montgavina",
+            "paragraphs": [
+              "L’Ajuntament fa el manteniment de les franges de protecció contra incendis de Quintmar, la Llevantina i Montgavina entre el desembre de 2026 i el febrer de 2027. Segons la normativa del Parc del Garraf, els treballs han d’acabar abans del 28 de febrer.",
+              "L’Ajuntament recorda que mantenir aquestes franges és una obligació legal de les urbanitzacions i que hi actua perquè a les comunitats els ha costat organitzar-se. Garraf II i el Rat Penat són previstes per al 2027. L’avís no diu qui assumirà el cost. Consultes: Atenció Ciutadana, 010, o l’Ajuntament, 938 11 76 00."
+            ],
+            "nav": "Franges contra incendis"
+          }
+        ]
+      },
+      "es": {
+        "slug": "actualidad-sitges-2026-12-14",
+        "title": "Sin trenes hasta Gavà, canteras de Garraf y franjas contra incendios",
+        "summary": "Tres novedades del 10 y el 11 de diciembre y qué significan para los vecinos.",
+        "category": "Servicios locales",
+        "image": "/observatory/assets/sitges-update-2026-12-14.webp",
+        "image_alt": "The Daily Observatory, 14 de diciembre de 2026",
+        "sections": [
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Sin trenes entre Sitges y Gavà del 15 al 21 de diciembre",
+            "paragraphs": [
+              "Por obras en la estación de Castelldefels, Rodalies no circulará entre Vilanova i la Geltrú y Gavà desde el martes 15 hasta el lunes 21 de diciembre. Renfe ofrece autobuses alternativos: un minibús cada 30 minutos de Sitges a Gavà, con paradas en Garraf, Platja de Castelldefels y Castelldefels, y dos líneas cada 20 minutos de Vilanova a El Prat de Llobregat con parada en Sitges.",
+              "El Ayuntamiento ha reorganizado la parada del Passeig de Vilafranca, a la altura de Can Robert, para que los autobuses alternativos recojan pasajeros en Sitges. El aparcamiento de la plaza de la estación de Garraf también está afectado esos días.",
+              "Si viajas a Barcelona o al aeropuerto, calcula más tiempo y consulta los horarios en rodalies.gencat.cat antes de salir. El aviso municipal no indica el primer ni el último autobús."
+            ],
+            "nav": "Corte de tren 15-21 dic."
+          },
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Canteras de Garraf: el Ayuntamiento defiende el cierre en 2029",
+            "paragraphs": [
+              "El viernes 11 de diciembre el Ayuntamiento y los vecinos de Garraf celebraron la primera reunión de la comisión de trabajo por el cierre de las canteras, con la alcaldesa, concejales, personal técnico, representantes vecinales y entidades ambientales.",
+              "La posición municipal, recogida en una moción del gobierno aprobada por unanimidad en el Pleno, es que la extracción debe terminar cuando venzan los permisos actuales, el 26 de abril de 2029, y rechaza cualquier renovación. No se ha anunciado ninguna consulta pública ni trámite formal sobre los permisos. Hemos actualizado nuestro artículo sobre las canteras con esta situación."
+            ],
+            "nav": "Canteras de Garraf"
+          },
+          {
+            "label": "Observatorio de Sitges",
+            "title": "Franjas contra incendios en Quintmar, La Llevantina y Montgavina",
+            "paragraphs": [
+              "El Ayuntamiento realiza el mantenimiento de las franjas de protección contra incendios de Quintmar, La Llevantina y Montgavina entre diciembre de 2026 y febrero de 2027. Según la normativa del Parc del Garraf, los trabajos deben terminar antes del 28 de febrero.",
+              "El Ayuntamiento recuerda que mantener estas franjas es una obligación legal de las urbanizaciones y que actúa porque a las comunidades les ha costado organizarse. Garraf II y Rat Penat están previstas para 2027. El aviso no dice quién asumirá el coste. Consultas: Atenció Ciutadana, 010, o el Ayuntamiento, 938 11 76 00."
+            ],
+            "nav": "Franjas contra incendios"
+          }
+        ]
       }
     }
   ]

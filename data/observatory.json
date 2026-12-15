@@ -1536,6 +1536,357 @@
         ],
         "image": "/observatory/assets/number-plate-reading-2026.png"
       }
+    },
+    {
+      "id": "number-plate-reading-legal-framework",
+      "status": "published",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "BOE",
+          "date": "2021-05-27",
+          "title": "Ley Orgánica 7/2021, de protección de datos personales tratados para fines de prevención, detección, investigación y enjuiciamiento de infracciones penales (texto consolidado)",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8806"
+        },
+        {
+          "publisher": "BOE",
+          "date": "1997-08-05",
+          "title": "Ley Orgánica 4/1997, por la que se regula la utilización de videocámaras por las Fuerzas y Cuerpos de Seguridad en lugares públicos (texto consolidado)",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17574"
+        },
+        {
+          "publisher": "EUR-Lex",
+          "date": "2016-05-04",
+          "title": "Directive (EU) 2016/680 (Law Enforcement Directive)",
+          "url": "https://eur-lex.europa.eu/eli/dir/2016/680/oj"
+        },
+        {
+          "publisher": "EUR-Lex",
+          "date": "2016-05-04",
+          "title": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+        },
+        {
+          "publisher": "European Commission · AI Act Service Desk",
+          "date": "2025-02-02",
+          "title": "AI Act, Article 5: prohibited AI practices (applicable since 2 February 2025)",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+        },
+        {
+          "publisher": "Agencia Española de Protección de Datos",
+          "date": "2026-12-15",
+          "title": "Advertencia preventiva a un ayuntamiento sobre videovigilancia con funciones de IA (AI/00171/2026), consultada el 15/12/2026",
+          "url": "https://www.aepd.es/documento/ai-00171-2026-advertencia.pdf"
+        },
+        {
+          "publisher": "Portal Jurídic de Catalunya",
+          "date": "1999-05-18",
+          "title": "Decret 134/1999, de regulació de la videovigilància per part de la policia de la Generalitat i de les policies locals de Catalunya",
+          "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1999/05/18/134"
+        },
+        {
+          "publisher": "Generalitat de Catalunya",
+          "date": "2025-12-27",
+          "title": "El sistema LECTIO de lectors de matrícules connecta 70 municipis",
+          "url": "https://govern.cat/salapremsa/notes-premsa/779396/el-sistema-lectio-de-lectors-de-matricules-connecta-70-municipis-sense-policia-local-per-reforcar-ne-la-seguretat"
+        },
+        {
+          "publisher": "Federació de Municipis de Catalunya",
+          "date": "2026-10-01",
+          "title": "Ordre ISP/185/2026: subvencions per a lectors de matrícules a ajuntaments amb policia local",
+          "url": "https://fmc.cat/noticia_fitxa_sf.aspx?id=44826"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-14",
+          "title": "La Junta de Govern Local aprova l’adjudicació del contracte de sistemes de lectura de matrícules",
+          "url": "https://www.sitges.cat/actualitat/noticies/la-junta-de-govern-local-aprova-l2019adjudicacio-del-contracte-de-sistemes-de-lectura-de-matricules"
+        }
+      ],
+      "en": {
+        "slug": "number-plate-reading-legal-framework",
+        "title": "Number plate readers in Sitges: what the law says",
+        "summary": "Why the Town Hall’s new number plate reading system is allowed, which European, Spanish and Catalan rules apply, and what residents have a right to know.",
+        "category": "Security and mobility",
+        "image_alt": "United for Sitges graphic: Number plate readers, what the law says. EU, Spain, Catalonia and what residents must be told.",
+        "sections": [
+          {
+            "label": "Documented facts",
+            "title": "What Sitges has approved",
+            "paragraphs": [
+              "On 14 December 2026, Sitges’ Local Government Board awarded Alphanet Security Systems SL the contract to install automatic number plate readers (OCR/ANPR) and to renew the municipal video surveillance platform, including intelligent video analytics and a control centre. The Town Hall gives three months for installation and three years of maintenance. It presents the system as a tool for public safety and mobility. We covered the decision in a separate article.",
+              "This article explains the legal framework in plain language. It is civic information, not legal advice."
+            ]
+          },
+          {
+            "label": "Documented facts",
+            "title": "Two legal regimes, depending on the purpose",
+            "nav": "Two legal regimes",
+            "paragraphs": [
+              "Which rules apply depends on what the data is used for. When the local police use cameras to prevent, detect or investigate crime, the EU’s Law Enforcement Directive (2016/680) applies, not the GDPR. Spain transposed it with Organic Law 7/2021. The older Organic Law 4/1997 on video cameras used by the police in public places also remains in force.",
+              "When the same cameras are used for traffic and mobility, for example to manage access or issue traffic fines, the general data protection rules apply: the GDPR and Spain’s Organic Law 3/2018 (LOPDGDD), together with traffic legislation. Because Sitges describes its system as serving both safety and mobility, both regimes are likely to be relevant."
+            ]
+          },
+          {
+            "label": "Documented facts",
+            "title": "What the law requires before the cameras work",
+            "nav": "Conditions",
+            "paragraphs": [
+              "Prior authorisation. Under Organic Law 4/1997, fixed police cameras in public places need an authorisation, issued after a report from a commission chaired by a judge. In Catalonia, Decree 134/1999 sets the procedure: the mayor requests the installation, and the Generalitat’s Director General for Public Safety authorises it after a favourable report from the Catalan Video Surveillance Devices Control Commission. The Sitges contract includes the “legalisation” of the system, which points to this procedure.",
+              "Proportionality and risk assessment. Organic Law 7/2021 (article 16) requires the body responsible to assess whether fixed cameras are suitable and the least intrusive option, and to carry out a risk analysis or a data protection impact assessment, based on the possible harm to citizens and the purpose pursued.",
+              "Limited retention. Organic Law 7/2021 (article 18) says recordings must be destroyed within three months at most, unless they are linked to serious offences, an ongoing police investigation or an open judicial or administrative procedure. Organic Law 4/1997 (article 8) sets one month for the cameras it covers."
+            ]
+          },
+          {
+            "label": "Documented facts",
+            "title": "What residents must be told",
+            "nav": "Duty to inform",
+            "paragraphs": [
+              "The law requires that citizens be informed “clearly and permanently” that fixed cameras exist, without specifying their location, and of the authority responsible to whom they can address their rights (article 16.5 of Organic Law 7/2021; article 9 of Organic Law 4/1997). In practice this usually means information signs.",
+              "The body responsible must also make basic information available: who is responsible, how to contact the data protection officer, the purposes of the processing and how to exercise data protection rights (article 21 of Organic Law 7/2021; article 13 of the GDPR for traffic uses).",
+              "There is no legal obligation to hold a public consultation or to publish a map of where the readers are."
+            ]
+          },
+          {
+            "label": "Documented facts",
+            "title": "Artificial intelligence: where the red lines are",
+            "nav": "AI and video analytics",
+            "paragraphs": [
+              "Since 2 February 2025, the EU AI Act (article 5) prohibits the use of real-time remote biometric identification, such as live facial recognition, in publicly accessible spaces for law enforcement, apart from narrow exceptions. Reading a number plate is not biometric data, so number plate readers as such are not banned.",
+              "The “intelligent video analytics” included in the Sitges contract deserves attention. In 2026 the Spanish Data Protection Agency (AEPD) sent preventive warnings to town halls planning AI features in their camera networks. It asked them to justify each function as necessary and proportionate, to check whether facial recognition functions exist anywhere in the system, even if switched off, to carry out an impact assessment before processing, to set retention periods and to give people clear, accessible information. In the AEPD’s words, the fact that a function is technically available is not in itself enough to justify using it."
+            ]
+          },
+          {
+            "label": "Attributed position",
+            "title": "Why number plate readers are spreading in Catalonia",
+            "nav": "Context",
+            "paragraphs": [
+              "The Generalitat actively promotes these systems. Its LECTIO network of number plate readers, run by the Mossos d’Esquadra, already connects 70 municipalities without a local police force, and towns with their own police, starting with Gavà, have asked to join. According to the Generalitat, Mossos units used it in more than 160,000 queries in 2025 linked to ongoing investigations and public safety incidents. In autumn 2026 the Interior Department approved grants (Order ISP/185/2026) for number plate readers in towns with a local police force and fewer than 50,000 inhabitants, on condition that the installation is authorised."
+            ]
+          },
+          {
+            "label": "Our analysis",
+            "title": "So, is it legal?",
+            "paragraphs": [
+              "Yes. Number plate reading by a local police force is provided for in European and Spanish law and encouraged by the Generalitat. Whether the Sitges system is lawful in practice depends on the conditions above: a valid authorisation, a documented proportionality and impact assessment, limited retention, clear information for the public and careful limits on video analytics.",
+              "The legal duty to inform residents is modest. The Town Hall can meet it with signs and a privacy notice, without announcing where the readers are. Any further transparency, such as publishing the authorisation, the impact assessment or the retention rules, is a choice the Town Hall can make, and something residents can ask for."
+            ]
+          },
+          {
+            "label": "Open questions",
+            "title": "What we will ask the Town Hall",
+            "nav": "Our questions",
+            "paragraphs": [],
+            "bullets": [
+              "Has the system been authorised, when, and for which locations?",
+              "Has a data protection impact assessment been carried out, and will a summary be published?",
+              "How long will plate readings and images be kept, and who can access them?",
+              "Will the system be connected to the Mossos d’Esquadra’s LECTIO network, so that data is shared?",
+              "Which video analytics functions will be switched on, and is facial recognition excluded?",
+              "What is the total cost of the contract, including three years of maintenance?"
+            ]
+          },
+          {
+            "label": "Next steps",
+            "title": "What you can do",
+            "paragraphs": [
+              "You have the right to ask the body responsible for the system whether your data has been processed and to exercise your data protection rights. If you believe your rights have not been respected, you can complain to the data protection authority.",
+              "Anyone can also ask the Town Hall for public information about the contract and the system under Catalonia’s transparency law. We will publish the answers we receive."
+            ]
+          }
+        ],
+        "image": "/observatory/assets/number-plate-reading-legal-framework.png"
+      },
+      "ca": {
+        "slug": "lectura-matricules-marc-legal",
+        "title": "Lectors de matrícules a Sitges: què diu la llei",
+        "summary": "Per què el nou sistema de lectura de matrícules de l’Ajuntament està permès, quines normes europees, espanyoles i catalanes s’hi apliquen i què té dret a saber el veïnat.",
+        "category": "Seguretat i mobilitat",
+        "image_alt": "Gràfica d’United for Sitges: lectors de matrícules, què diu la llei. UE, Espanya, Catalunya i què s’ha d’informar al veïnat.",
+        "sections": [
+          {
+            "label": "Fets documentats",
+            "title": "Què ha aprovat Sitges",
+            "paragraphs": [
+              "El 14 de desembre de 2026, la Junta de Govern Local de Sitges va adjudicar a Alphanet Security Systems SL el contracte per instal·lar lectors automàtics de matrícules (OCR/ANPR) i renovar la plataforma municipal de videovigilància, amb analítica intel·ligent de vídeo i un centre de control. L’Ajuntament preveu tres mesos d’instal·lació i tres anys de manteniment, i presenta el sistema com una eina de seguretat ciutadana i mobilitat. Vam explicar la decisió en un altre article.",
+              "Aquest article explica el marc legal en un llenguatge planer. És informació cívica, no assessorament jurídic."
+            ]
+          },
+          {
+            "label": "Fets documentats",
+            "title": "Dos règims legals, segons la finalitat",
+            "nav": "Dos règims legals",
+            "paragraphs": [
+              "Les normes aplicables depenen de per a què es fan servir les dades. Quan la policia local utilitza càmeres per prevenir, detectar o investigar delictes, s’aplica la Directiva europea 2016/680, no el RGPD. Espanya la va incorporar amb la Llei orgànica 7/2021. També continua vigent la Llei orgànica 4/1997, sobre les videocàmeres de les forces de seguretat en llocs públics.",
+              "Quan les mateixes càmeres es fan servir per al trànsit i la mobilitat, per exemple per controlar accessos o posar multes de trànsit, s’aplica la normativa general de protecció de dades: el RGPD i la Llei orgànica 3/2018 (LOPDGDD), juntament amb la legislació de trànsit. Com que Sitges presenta el sistema per a seguretat i mobilitat, probablement hi intervenen tots dos règims."
+            ]
+          },
+          {
+            "label": "Fets documentats",
+            "title": "Què exigeix la llei abans que les càmeres funcionin",
+            "nav": "Condicions",
+            "paragraphs": [
+              "Autorització prèvia. Segons la Llei orgànica 4/1997, les càmeres policials fixes en llocs públics necessiten una autorització, emesa després de l’informe d’una comissió presidida per un magistrat. A Catalunya, el Decret 134/1999 en fixa el procediment: l’alcalde sol·licita la instal·lació i el director general de Seguretat Ciutadana de la Generalitat l’autoritza amb l’informe previ favorable de la Comissió de Control dels Dispositius de Videovigilància. El contracte de Sitges inclou la “legalització” del sistema, que apunta a aquest procediment.",
+              "Proporcionalitat i anàlisi de riscos. La Llei orgànica 7/2021 (article 16) obliga el responsable a valorar si les càmeres fixes són idònies i la opció menys intrusiva, i a fer una anàlisi de riscos o una avaluació d’impacte en protecció de dades, segons el perjudici possible per a la ciutadania i la finalitat perseguida.",
+              "Conservació limitada. La Llei orgànica 7/2021 (article 18) diu que les gravacions s’han de destruir en un termini màxim de tres mesos, llevat que estiguin vinculades a infraccions greus, a una investigació policial en curs o a un procediment judicial o administratiu obert. La Llei orgànica 4/1997 (article 8) fixa un mes per a les càmeres que regula."
+            ]
+          },
+          {
+            "label": "Fets documentats",
+            "title": "Què s’ha d’informar al veïnat",
+            "nav": "Deure d’informar",
+            "paragraphs": [
+              "La llei exigeix informar la ciutadania “de manera clara i permanent” de l’existència de càmeres fixes, sense especificar-ne l’emplaçament, i de l’autoritat responsable davant la qual es poden exercir els drets (article 16.5 de la Llei orgànica 7/2021; article 9 de la Llei orgànica 4/1997). A la pràctica, normalment vol dir cartells informatius.",
+              "El responsable també ha de posar a disposició informació bàsica: qui és el responsable, com contactar amb el delegat de protecció de dades, les finalitats del tractament i com exercir els drets (article 21 de la Llei orgànica 7/2021; article 13 del RGPD per als usos de trànsit).",
+              "No hi ha cap obligació legal de fer una consulta pública ni de publicar un mapa amb la ubicació dels lectors."
+            ]
+          },
+          {
+            "label": "Fets documentats",
+            "title": "Intel·ligència artificial: on són les línies vermelles",
+            "nav": "IA i analítica de vídeo",
+            "paragraphs": [
+              "Des del 2 de febrer de 2025, el Reglament europeu d’IA (article 5) prohibeix la identificació biomètrica remota en temps real, com el reconeixement facial en directe, en espais d’accés públic amb finalitats policials, llevat d’excepcions molt limitades. Llegir una matrícula no és una dada biomètrica, de manera que els lectors de matrícules en si no estan prohibits.",
+              "L’“analítica intel·ligent de vídeo” inclosa en el contracte de Sitges mereix atenció. El 2026, l’Agència Espanyola de Protecció de Dades (AEPD) va enviar advertiments preventius a ajuntaments que preveien funcions d’IA a les seves xarxes de càmeres. Els va demanar justificar cada funció com a necessària i proporcionada, comprovar si el sistema té funcions de reconeixement facial, encara que estiguin desactivades, fer una avaluació d’impacte abans del tractament, fixar terminis de conservació i informar la ciutadania de manera clara i accessible. Segons l’AEPD, que una funció estigui disponible tècnicament no justifica per si sola que es faci servir."
+            ]
+          },
+          {
+            "label": "Posició atribuïda",
+            "title": "Per què els lectors de matrícules s’estenen a Catalunya",
+            "nav": "Context",
+            "paragraphs": [
+              "La Generalitat impulsa activament aquests sistemes. La seva xarxa LECTIO de lectors de matrícules, gestionada pels Mossos d’Esquadra, ja connecta 70 municipis sense policia local, i municipis amb policia pròpia, començant per Gavà, han demanat adherir-s’hi. Segons la Generalitat, el 2025 les unitats dels Mossos la van fer servir en més de 160.000 consultes relacionades amb investigacions en curs i incidents de seguretat ciutadana. A la tardor de 2026, el Departament d’Interior va aprovar ajuts (Ordre ISP/185/2026) per a lectors de matrícules en municipis amb policia local i menys de 50.000 habitants, amb la condició que la instal·lació estigui autoritzada."
+            ]
+          },
+          {
+            "label": "La nostra anàlisi",
+            "title": "Aleshores, és legal?",
+            "paragraphs": [
+              "Sí. La lectura de matrícules per part d’una policia local està prevista en la legislació europea i espanyola, i la Generalitat l’impulsa. Que el sistema de Sitges sigui legal a la pràctica depèn de les condicions anteriors: una autorització vàlida, una valoració de proporcionalitat i d’impacte documentada, una conservació limitada, informació clara per a la ciutadania i límits estrictes a l’analítica de vídeo.",
+              "El deure legal d’informar el veïnat és modest. L’Ajuntament el pot complir amb cartells i una nota informativa, sense dir on són els lectors. Qualsevol transparència addicional, com publicar l’autorització, l’avaluació d’impacte o les regles de conservació, és una decisió de l’Ajuntament, i una cosa que el veïnat pot demanar."
+            ]
+          },
+          {
+            "label": "Preguntes obertes",
+            "title": "Què preguntarem a l’Ajuntament",
+            "nav": "Les nostres preguntes",
+            "paragraphs": [],
+            "bullets": [
+              "El sistema està autoritzat? Des de quan i per a quins punts?",
+              "S’ha fet una avaluació d’impacte en protecció de dades i se’n publicarà un resum?",
+              "Quant de temps es conservaran les lectures i les imatges, i qui hi podrà accedir?",
+              "El sistema es connectarà a la xarxa LECTIO dels Mossos d’Esquadra i, per tant, es compartiran les dades?",
+              "Quines funcions d’analítica de vídeo s’activaran? Queda exclòs el reconeixement facial?",
+              "Quin és el cost total del contracte, inclosos els tres anys de manteniment?"
+            ]
+          },
+          {
+            "label": "Proper pas",
+            "title": "Què pots fer",
+            "paragraphs": [
+              "Tens dret a preguntar al responsable del sistema si ha tractat les teves dades i a exercir els teus drets de protecció de dades. Si creus que no s’han respectat, pots presentar una reclamació davant l’autoritat de protecció de dades.",
+              "Qualsevol persona també pot demanar a l’Ajuntament informació pública sobre el contracte i el sistema d’acord amb la llei catalana de transparència. Publicarem les respostes que rebem."
+            ]
+          }
+        ],
+        "image": "/observatory/assets/number-plate-reading-legal-framework.png"
+      },
+      "es": {
+        "slug": "lectura-matriculas-marco-legal",
+        "title": "Lectores de matrículas en Sitges: qué dice la ley",
+        "summary": "Por qué el nuevo sistema de lectura de matrículas del Ayuntamiento está permitido, qué normas europeas, españolas y catalanas se aplican y qué tienen derecho a saber los vecinos.",
+        "category": "Seguridad y movilidad",
+        "image_alt": "Gráfica de United for Sitges: lectores de matrículas, qué dice la ley. UE, España, Cataluña y qué se debe informar a los vecinos.",
+        "sections": [
+          {
+            "label": "Hechos documentados",
+            "title": "Qué ha aprobado Sitges",
+            "paragraphs": [
+              "El 14 de diciembre de 2026, la Junta de Gobierno Local de Sitges adjudicó a Alphanet Security Systems SL el contrato para instalar lectores automáticos de matrículas (OCR/ANPR) y renovar la plataforma municipal de videovigilancia, con analítica inteligente de vídeo y un centro de control. El Ayuntamiento prevé tres meses de instalación y tres años de mantenimiento, y presenta el sistema como una herramienta de seguridad ciudadana y movilidad.",
+              "Este artículo explica el marco legal en un lenguaje sencillo. Es información cívica, no asesoramiento jurídico."
+            ]
+          },
+          {
+            "label": "Hechos documentados",
+            "title": "Dos regímenes legales, según la finalidad",
+            "nav": "Dos regímenes legales",
+            "paragraphs": [
+              "Las normas aplicables dependen de para qué se usan los datos. Cuando la policía local utiliza cámaras para prevenir, detectar o investigar delitos, se aplica la Directiva europea 2016/680, no el RGPD. España la incorporó con la Ley Orgánica 7/2021. También sigue vigente la Ley Orgánica 4/1997, sobre videocámaras de las fuerzas de seguridad en lugares públicos.",
+              "Cuando las mismas cámaras se usan para el tráfico y la movilidad, por ejemplo para controlar accesos o poner multas de tráfico, se aplica la normativa general de protección de datos: el RGPD y la Ley Orgánica 3/2018 (LOPDGDD), junto con la legislación de tráfico. Como Sitges presenta el sistema para seguridad y movilidad, probablemente intervienen ambos regímenes."
+            ]
+          },
+          {
+            "label": "Hechos documentados",
+            "title": "Qué exige la ley antes de que las cámaras funcionen",
+            "nav": "Condiciones",
+            "paragraphs": [
+              "Autorización previa. Según la Ley Orgánica 4/1997, las cámaras policiales fijas en lugares públicos necesitan una autorización, emitida tras el informe de una comisión presidida por un magistrado. En Cataluña, el Decreto 134/1999 fija el procedimiento: el alcalde solicita la instalación y el director general de Seguridad Ciudadana de la Generalitat la autoriza con el informe previo favorable de la Comisión de Control de los Dispositivos de Videovigilancia. El contrato de Sitges incluye la “legalización” del sistema, lo que apunta a este procedimiento.",
+              "Proporcionalidad y análisis de riesgos. La Ley Orgánica 7/2021 (artículo 16) obliga al responsable a valorar si las cámaras fijas son idóneas y la opción menos intrusiva, y a realizar un análisis de riesgos o una evaluación de impacto en protección de datos, según el posible perjuicio para la ciudadanía y la finalidad perseguida.",
+              "Conservación limitada. La Ley Orgánica 7/2021 (artículo 18) establece que las grabaciones deben destruirse en un plazo máximo de tres meses, salvo que estén vinculadas a infracciones graves, a una investigación policial en curso o a un procedimiento judicial o administrativo abierto. La Ley Orgánica 4/1997 (artículo 8) fija un mes para las cámaras que regula."
+            ]
+          },
+          {
+            "label": "Hechos documentados",
+            "title": "Qué se debe informar a los vecinos",
+            "nav": "Deber de informar",
+            "paragraphs": [
+              "La ley exige informar a la ciudadanía “de manera clara y permanente” de la existencia de cámaras fijas, sin especificar su emplazamiento, y de la autoridad responsable ante la que ejercer los derechos (artículo 16.5 de la Ley Orgánica 7/2021; artículo 9 de la Ley Orgánica 4/1997). En la práctica, suele significar carteles informativos.",
+              "El responsable también debe poner a disposición información básica: quién es el responsable, cómo contactar con el delegado de protección de datos, las finalidades del tratamiento y cómo ejercer los derechos (artículo 21 de la Ley Orgánica 7/2021; artículo 13 del RGPD para los usos de tráfico).",
+              "No existe ninguna obligación legal de hacer una consulta pública ni de publicar un mapa con la ubicación de los lectores."
+            ]
+          },
+          {
+            "label": "Hechos documentados",
+            "title": "Inteligencia artificial: dónde están las líneas rojas",
+            "nav": "IA y analítica de vídeo",
+            "paragraphs": [
+              "Desde el 2 de febrero de 2025, el Reglamento europeo de IA (artículo 5) prohíbe la identificación biométrica remota en tiempo real, como el reconocimiento facial en directo, en espacios de acceso público con fines policiales, salvo excepciones muy limitadas. Leer una matrícula no es un dato biométrico, por lo que los lectores de matrículas en sí no están prohibidos.",
+              "La “analítica inteligente de vídeo” incluida en el contrato de Sitges merece atención. En 2026 la Agencia Española de Protección de Datos (AEPD) envió advertencias preventivas a ayuntamientos que preveían funciones de IA en sus redes de cámaras. Les pidió justificar cada función como necesaria y proporcionada, comprobar si el sistema tiene funciones de reconocimiento facial, aunque estén desactivadas, hacer una evaluación de impacto antes del tratamiento, fijar plazos de conservación e informar a la ciudadanía de forma clara y accesible. Según la AEPD, que una función esté técnicamente disponible no justifica por sí solo su uso."
+            ]
+          },
+          {
+            "label": "Posición atribuida",
+            "title": "Por qué los lectores de matrículas se extienden en Cataluña",
+            "nav": "Contexto",
+            "paragraphs": [
+              "La Generalitat impulsa activamente estos sistemas. Su red LECTIO de lectores de matrículas, gestionada por los Mossos d’Esquadra, ya conecta 70 municipios sin policía local, y municipios con policía propia, empezando por Gavà, han pedido adherirse. Según la Generalitat, en 2025 las unidades de los Mossos la utilizaron en más de 160.000 consultas relacionadas con investigaciones en curso e incidentes de seguridad ciudadana. En otoño de 2026 el Departament d’Interior aprobó ayudas (Orden ISP/185/2026) para lectores de matrículas en municipios con policía local y menos de 50.000 habitantes, con la condición de que la instalación esté autorizada."
+            ]
+          },
+          {
+            "label": "Nuestro análisis",
+            "title": "Entonces, ¿es legal?",
+            "paragraphs": [
+              "Sí. La lectura de matrículas por parte de una policía local está prevista en la legislación europea y española, y la Generalitat la impulsa. Que el sistema de Sitges sea legal en la práctica depende de las condiciones anteriores: una autorización válida, una valoración de proporcionalidad y de impacto documentada, una conservación limitada, información clara para la ciudadanía y límites estrictos a la analítica de vídeo.",
+              "El deber legal de informar a los vecinos es modesto. El Ayuntamiento puede cumplirlo con carteles y una nota informativa, sin decir dónde están los lectores. Cualquier transparencia adicional, como publicar la autorización, la evaluación de impacto o las reglas de conservación, es una decisión del Ayuntamiento, y algo que los vecinos pueden pedir."
+            ]
+          },
+          {
+            "label": "Preguntas abiertas",
+            "title": "Qué preguntaremos al Ayuntamiento",
+            "nav": "Nuestras preguntas",
+            "paragraphs": [],
+            "bullets": [
+              "¿Está autorizado el sistema? ¿Desde cuándo y para qué puntos?",
+              "¿Se ha hecho una evaluación de impacto en protección de datos y se publicará un resumen?",
+              "¿Cuánto tiempo se conservarán las lecturas y las imágenes, y quién podrá acceder a ellas?",
+              "¿Se conectará el sistema a la red LECTIO de los Mossos d’Esquadra y, por tanto, se compartirán los datos?",
+              "¿Qué funciones de analítica de vídeo se activarán? ¿Queda excluido el reconocimiento facial?",
+              "¿Cuál es el coste total del contrato, incluidos los tres años de mantenimiento?"
+            ]
+          },
+          {
+            "label": "Próximo paso",
+            "title": "Qué puedes hacer",
+            "paragraphs": [
+              "Tienes derecho a preguntar al responsable del sistema si ha tratado tus datos y a ejercer tus derechos de protección de datos. Si crees que no se han respetado, puedes presentar una reclamación ante la autoridad de protección de datos.",
+              "Cualquier persona puede pedir además al Ayuntamiento información pública sobre el contrato y el sistema de acuerdo con la ley catalana de transparencia. Publicaremos las respuestas que recibamos."
+            ]
+          }
+        ],
+        "image": "/observatory/assets/number-plate-reading-legal-framework.png"
+      }
     }
   ]
 }

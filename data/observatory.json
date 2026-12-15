@@ -1419,6 +1419,123 @@
         ],
         "image": "/observatory/assets/hospitality-grants-2026.png"
       }
+    },
+    {
+      "id": "number-plate-reading-2026",
+      "status": "published",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-14",
+          "title": "La Junta de Govern Local aprova l’adjudicació del contracte de sistemes de lectura de matrícules",
+          "url": "https://www.sitges.cat/actualitat/noticies/la-junta-de-govern-local-aprova-l2019adjudicacio-del-contracte-de-sistemes-de-lectura-de-matricules"
+        }
+      ],
+      "en": {
+        "slug": "number-plate-reading-2026",
+        "title": "Automatic number plate reading: what changes for people who live in Sitges",
+        "summary": "The Town Hall has awarded the contract for number plate readers and an upgraded video surveillance platform. What was decided, what it means for residents and the questions we will follow.",
+        "category": "Security and mobility",
+        "image_alt": "United for Sitges graphic: Automatic number plate reading, contract awarded. What it means for residents.",
+        "sections": [
+          {
+            "label": "Documented facts",
+            "title": "What was decided",
+            "paragraphs": [
+              "On 14 December 2026, Sitges’ Local Government Board (Junta de Govern Local) awarded Alphanet Security Systems SL the contract for automatic number plate reading systems. The award was made under the Localret consortium’s framework agreement for number plate reading (OCR/ANPR) systems.",
+              "The contract covers supplying and installing number plate readers in Sitges, setting them up and putting them into service, with their software, communications and legalisation. It also renews the municipal video management platform (VMS) and the intelligent video analytics platform of the municipal video surveillance system, as a second phase, with a control centre.",
+              "The Town Hall gives three months for installation and three years of maintenance and technical support, including maintenance of the management and communications software platform. The date the system will start operating has not been announced."
+            ]
+          },
+          {
+            "label": "Attributed position",
+            "title": "How the Town Hall presents it",
+            "paragraphs": [
+              "The Town Hall describes the system as a video surveillance tool for public safety and mobility, with intelligent image analytics."
+            ]
+          },
+          {
+            "label": "Our analysis",
+            "title": "What it means for residents",
+            "paragraphs": [
+              "If you drive or ride a motorbike in Sitges, the system will be able to read your number plate when you pass a covered point. Its real impact will depend on where the readers are installed, what uses are authorised and how the data on each pass is managed. The municipal notice does not give the contract amount, the locations of the readers or the data retention rules."
+            ]
+          },
+          {
+            "label": "Open questions",
+            "title": "The questions we will follow",
+            "paragraphs": [],
+            "bullets": [
+              "Coverage: which streets or entry points will have readers, and how will residents be informed?",
+              "Use of data: what information will be recorded with the plate, how long will it be kept, and who will be able to access it?",
+              "Video analytics: which functions will actually be switched on, and in what circumstances can they be used?",
+              "Costs and results: how much will the system cost, including three years of maintenance, and what indicators will the Town Hall use to assess and report the results?"
+            ]
+          },
+          {
+            "label": "Next steps",
+            "title": "What to watch next",
+            "paragraphs": [
+              "The next documents to follow are the award contract and the information the Town Hall publishes before the system goes live."
+            ]
+          }
+        ],
+        "image": "/observatory/assets/number-plate-reading-2026.png"
+      },
+      "ca": {
+        "slug": "lectura-matricules-2026",
+        "title": "Lectura automàtica de matrícules: què canvia per a qui viu a Sitges",
+        "summary": "L’Ajuntament ha adjudicat el contracte dels lectors de matrícules i de la renovació de la plataforma de videovigilància. Què s’ha decidit, què significa per al veïnat i les preguntes que seguirem.",
+        "category": "Seguretat i mobilitat",
+        "image_alt": "Gràfica d’United for Sitges sobre l’adjudicació del contracte de lectura automàtica de matrícules.",
+        "sections": [
+          {
+            "label": "Fets documentats",
+            "title": "Què s’ha decidit",
+            "paragraphs": [
+              "El 14 de desembre de 2026, la Junta de Govern Local de Sitges va adjudicar a Alphanet Security Systems SL el contracte de sistemes de lectura de matrícules. L’adjudicació s’ha fet dins de l’acord marc del consorci Localret per a sistemes de lectura de matrícules (OCR/ANPR).",
+              "El contracte inclou el subministrament i la instal·lació d’equips de lectura de matrícules al municipi, la seva posada en marxa i configuració, amb el programari, les comunicacions i la legalització. També renova la plataforma de gestió de vídeo (VMS) i la plataforma d’analítica intel·ligent de vídeo del sistema de videovigilància municipal, com a segona fase, amb un centre de control.",
+              "L’Ajuntament preveu tres mesos per a la instal·lació i tres anys de manteniment i suport tècnic, inclòs el manteniment de la plataforma de programari de gestió i comunicacions. Encara no s’ha anunciat la data d’entrada en funcionament."
+            ]
+          },
+          {
+            "label": "Posició atribuïda",
+            "title": "Com ho presenta l’Ajuntament",
+            "paragraphs": [
+              "L’Ajuntament descriu el sistema com una eina de videovigilància per a la seguretat ciutadana i la mobilitat, amb analítica intel·ligent d’imatges."
+            ]
+          },
+          {
+            "label": "La nostra anàlisi",
+            "title": "Què significa per al veïnat",
+            "paragraphs": [
+              "Si circules amb cotxe o moto per Sitges, el sistema podrà llegir la teva matrícula quan passis per un punt cobert. L’impacte real dependrà d’on s’instal·lin els lectors, dels usos autoritzats i de com es gestionin les dades de cada pas. La nota municipal no indica l’import del contracte, la ubicació dels lectors ni el temps de conservació de les dades."
+            ]
+          },
+          {
+            "label": "Preguntes obertes",
+            "title": "Les preguntes que seguirem",
+            "paragraphs": [],
+            "bullets": [
+              "Cobertura: en quins carrers o accessos s’instal·laran els lectors i com se n’informarà el veïnat?",
+              "Ús de les dades: quina informació es registrarà amb la matrícula, quant de temps es conservarà i qui hi podrà accedir?",
+              "Analítica de vídeo: quines funcions s’activaran realment i en quines circumstàncies es podran fer servir?",
+              "Costos i resultats: quant costarà el sistema, inclosos els tres anys de manteniment, i amb quins indicadors avaluarà i comunicarà els resultats l’Ajuntament?"
+            ]
+          },
+          {
+            "label": "Proper pas",
+            "title": "Què cal seguir",
+            "paragraphs": [
+              "Els propers documents a seguir són el contracte d’adjudicació i la informació que l’Ajuntament publiqui abans de l’activació del sistema."
+            ]
+          }
+        ],
+        "image": "/observatory/assets/number-plate-reading-2026.png"
+      }
     }
   ]
 }

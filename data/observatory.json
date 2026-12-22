@@ -2411,6 +2411,243 @@
           }
         ]
       }
+    },
+    {
+      "id": "sitges-beach-plan-2027-2031",
+      "status": "published",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61596354068506",
+      "sources": [
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-12-21",
+          "title": "Acords de la Junta de Govern Local (aprovació provisional del pla de platges 2027-2031)",
+          "url": "https://www.sitges.cat/actualitat/noticies/acords-de-la-junta-de-govern-local-1797858288.87"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-10-05",
+          "title": "Acords de la Junta de Govern Local (aprovació inicial del pla de platges 2027-2031)",
+          "url": "https://www.sitges.cat/actualitat/noticies/acords-de-la-junta-de-govern-local-1791204567.28"
+        },
+        {
+          "publisher": "L'Eco de Sitges",
+          "date": "2026-11-13",
+          "title": "El nou Pla d’Usos de platges per al període 2027-2031 preveu continuïtat",
+          "url": "https://lecodesitges.cat/el-nou-pla-dusos-de-platges-per-al-periode-2027-2031-preveu-continuitat/"
+        },
+        {
+          "publisher": "Ajuntament de Sitges",
+          "date": "2026-05-28",
+          "title": "Platges: documentació del Pla d’Usos 2022-2026",
+          "url": "https://www.sitges.cat/serveis/platges"
+        },
+        {
+          "publisher": "Ajuntament de Sitges · text de desembre 2021, consultat",
+          "date": "2026-12-22",
+          "title": "Memòria del Pla de distribució d’usos i serveis de temporada de les platges 2022-2026 (text refós)",
+          "url": "https://www.sitges.cat/serveis/model-de-platges/documents/memoria_pu_2022-2026_text-refos.pdf"
+        }
+      ],
+      "en": {
+        "slug": "sitges-beach-plan-2027-2031",
+        "title": "What could change on your beach in summer 2027?",
+        "summary": "Sitges has provisionally approved a new five-year beach plan, but the announcement comes without maps. What is confirmed, what is not, and what to check on your beach.",
+        "category": "Beaches",
+        "image_alt": "United for Sitges illustration of a beach with sunbeds, a walkway and a chiringuito, and a question mark where the maps should be. Not a real beach layout.",
+        "image": "/observatory/assets/sitges-beach-plan-2027-2031.png",
+        "sections": [
+          {
+            "label": "Documented facts",
+            "title": "A new plan for every summer from 2027 to 2031",
+            "nav": "What is confirmed",
+            "paragraphs": [
+              "Where you put your towel, how you reach the water and how close the nearest chiringuito is all depend partly on a document few residents ever read. A new version is on its way.",
+              "On 21 December 2026 the council’s local government board (Junta de Govern Local) gave provisional approval to the beach plan for 2027-2031. A first version had received initial approval on 5 October, when the council described it as an update of the 2022-2026 plan and announced a 30-day period for public comments."
+            ]
+          },
+          {
+            "label": "Documented facts",
+            "title": "What the plan does",
+            "nav": "What the plan does",
+            "paragraphs": [
+              "Think of it as a seating plan for the sand. It sets out where chiringuitos, sunbeds, sports areas and public services can go during the summer season. It also includes criteria on accessibility, the environment and sustainability."
+            ]
+          },
+          {
+            "label": "What remains uncertain",
+            "title": "We have not yet found the December maps",
+            "nav": "What we do not know",
+            "paragraphs": [
+              "The council’s announcement confirms provisional approval but does not include the beach layouts. The October draft had its own maps (file 2276-000038-009453/2026). We have not found a public copy of the maps for the version provisionally approved on 21 December, so the next step is to request them from the council through its standard access-to-information procedure.",
+              "We therefore cannot tell you whether your beach will gain or lose anything, or whether the plan changed after October."
+            ]
+          },
+          {
+            "label": "Attributed positions",
+            "title": "No major changes, according to L’Eco",
+            "nav": "What L’Eco reported",
+            "paragraphs": [
+              "Writing about the October proposal, the local newspaper L’Eco de Sitges reported that the look of the beaches would not change greatly over the next five years. That is the newspaper’s assessment, and it came before the December approval."
+            ]
+          },
+          {
+            "label": "Our analysis",
+            "title": "What to check on your beach",
+            "nav": "What to check",
+            "paragraphs": [
+              "The 2022-2026 plan, still published on the council’s beaches page, is a useful starting point. When the new maps are available, compare three things on your beach. We have not confirmed whether the current limits carry over unchanged."
+            ],
+            "bullets": [
+              "Free space on the sand. Under the 2022-2026 plan, installations can take up at most half of an urban beach, measured at high tide, and 10% of a natural beach.",
+              "Access to the water. The same plan requires a free path at least three metres wide at each public access.",
+              "Services. Look for toilets, showers, walkways and assisted bathing points, and where they are."
+            ]
+          },
+          {
+            "label": "Next steps",
+            "title": "Our question to the council",
+            "nav": "Our question",
+            "paragraphs": [
+              "Will Sitges council publish the report, maps and activity sheets for the version approved on 21 December, and state what, if anything, changed from the version put on public display in October?",
+              "We will update this article when the documents are available."
+            ]
+          }
+        ]
+      },
+      "ca": {
+        "slug": "pla-platges-sitges-2027-2031",
+        "title": "Què podria canviar a la teva platja l’estiu del 2027?",
+        "summary": "Sitges ha aprovat provisionalment un nou pla de platges per a cinc anys, però el comunicat no inclou els plànols. Què està confirmat, què no, i què cal comprovar a la teva platja.",
+        "category": "Platges",
+        "image_alt": "Il·lustració d’United for Sitges: una platja amb gandules, una passera i una guingueta, i un interrogant al lloc dels plànols. No és una distribució real.",
+        "image": "/observatory/assets/sitges-beach-plan-2027-2031.png",
+        "sections": [
+          {
+            "label": "Fets documentats",
+            "title": "Un nou pla per a tots els estius del 2027 al 2031",
+            "nav": "Què està confirmat",
+            "paragraphs": [
+              "On poses la tovallola, com arribes a l’aigua i a quina distància tens la guingueta més propera depèn, en part, d’un document que poca gent llegeix. Ara n’arriba una nova versió.",
+              "El 21 de desembre de 2026 la Junta de Govern Local va aprovar provisionalment el pla de platges 2027-2031. Una primera versió havia rebut l’aprovació inicial el 5 d’octubre. Llavors l’Ajuntament la va presentar com una actualització del pla 2022-2026 i va anunciar trenta dies d’informació pública."
+            ]
+          },
+          {
+            "label": "Fets documentats",
+            "title": "Què fa el pla",
+            "nav": "Què fa el pla",
+            "paragraphs": [
+              "És com un plànol de taules, però a la sorra. Fixa on poden anar les guinguetes, les gandules, les zones esportives i els serveis públics durant la temporada d’estiu. També inclou criteris d’accessibilitat, medi ambient i sostenibilitat."
+            ]
+          },
+          {
+            "label": "Què queda per aclarir",
+            "title": "Encara no hem trobat els plànols de desembre",
+            "nav": "Què no sabem",
+            "paragraphs": [
+              "El comunicat municipal confirma l’aprovació provisional, però no inclou la distribució de les platges. L’esborrany d’octubre tenia els seus propis plànols (expedient 2276-000038-009453/2026). No hem trobat cap còpia pública dels plànols de la versió aprovada provisionalment el 21 de desembre. El pas següent és demanar-los a l’Ajuntament pel procediment ordinari d’accés a la informació pública.",
+              "Per això no podem dir si la teva platja hi guanyarà o hi perdrà res, ni si el pla ha canviat després de l’octubre."
+            ]
+          },
+          {
+            "label": "Posicions atribuïdes",
+            "title": "Sense grans canvis, segons L’Eco",
+            "nav": "Què va publicar L’Eco",
+            "paragraphs": [
+              "Sobre la proposta d’octubre, L’Eco de Sitges va informar que l’aspecte de les platges no canviaria gaire en els pròxims cinc anys. És la valoració del diari i és anterior a l’aprovació de desembre."
+            ]
+          },
+          {
+            "label": "La nostra anàlisi",
+            "title": "Què cal comprovar a la teva platja",
+            "nav": "Què cal comprovar",
+            "paragraphs": [
+              "El pla 2022-2026, encara publicat a la pàgina municipal de platges, és un bon punt de partida. Quan hi hagi els nous plànols, compara tres coses a la teva platja. No hem pogut confirmar si els límits actuals es mantenen igual."
+            ],
+            "bullets": [
+              "Espai lliure a la sorra. Segons el pla 2022-2026, les instal·lacions poden ocupar com a màxim la meitat d’una platja urbana, mesurada amb marea alta, i el 10% d’una platja natural.",
+              "Accés a l’aigua. El mateix pla exigeix un pas lliure d’almenys tres metres d’amplada a cada accés públic.",
+              "Serveis. Mira si hi ha lavabos, dutxes, passeres i punts de bany assistit, i on són."
+            ]
+          },
+          {
+            "label": "Propers passos",
+            "title": "La nostra pregunta a l’Ajuntament",
+            "nav": "La nostra pregunta",
+            "paragraphs": [
+              "Publicarà l’Ajuntament de Sitges la memòria, els plànols i les fitxes d’activitats de la versió aprovada el 21 de desembre, i indicarà què ha canviat, si és que ha canviat res, respecte de la versió exposada a l’octubre?",
+              "Actualitzarem aquest article quan els documents estiguin disponibles."
+            ]
+          }
+        ]
+      },
+      "es": {
+        "slug": "plan-playas-sitges-2027-2031",
+        "title": "¿Qué podría cambiar en tu playa en el verano de 2027?",
+        "summary": "Sitges ha aprobado provisionalmente un nuevo plan de playas para cinco años, pero el comunicado no incluye los planos. Qué está confirmado, qué no, y qué comprobar en tu playa.",
+        "category": "Playas",
+        "image_alt": "Ilustración de United for Sitges: una playa con hamacas, una pasarela y un chiringuito, y un interrogante en el lugar de los planos. No es una distribución real.",
+        "image": "/observatory/assets/sitges-beach-plan-2027-2031.png",
+        "sections": [
+          {
+            "label": "Hechos documentados",
+            "title": "Un nuevo plan para todos los veranos de 2027 a 2031",
+            "nav": "Qué está confirmado",
+            "paragraphs": [
+              "Dónde pones la toalla, cómo llegas al agua y a qué distancia tienes el chiringuito más cercano depende, en parte, de un documento que poca gente lee. Ahora llega una nueva versión.",
+              "El 21 de diciembre de 2026 la Junta de Govern Local aprobó provisionalmente el plan de playas 2027-2031. Una primera versión había recibido la aprobación inicial el 5 de octubre. Entonces el Ayuntamiento la presentó como una actualización del plan 2022-2026 y anunció treinta días de información pública."
+            ]
+          },
+          {
+            "label": "Hechos documentados",
+            "title": "Qué hace el plan",
+            "nav": "Qué hace el plan",
+            "paragraphs": [
+              "Es como un plano de mesas, pero en la arena. Fija dónde pueden ir los chiringuitos, las hamacas, las zonas deportivas y los servicios públicos durante la temporada de verano. También incluye criterios de accesibilidad, medio ambiente y sostenibilidad."
+            ]
+          },
+          {
+            "label": "Qué queda por aclarar",
+            "title": "Aún no hemos encontrado los planos de diciembre",
+            "nav": "Qué no sabemos",
+            "paragraphs": [
+              "El comunicado municipal confirma la aprobación provisional, pero no incluye la distribución de las playas. El borrador de octubre tenía sus propios planos (expediente 2276-000038-009453/2026). No hemos encontrado una copia pública de los planos de la versión aprobada provisionalmente el 21 de diciembre. El siguiente paso es pedirlos al Ayuntamiento por el procedimiento ordinario de acceso a la información pública.",
+              "Por eso no podemos decir si tu playa ganará o perderá algo, ni si el plan ha cambiado después de octubre."
+            ]
+          },
+          {
+            "label": "Posiciones atribuidas",
+            "title": "Sin grandes cambios, según L’Eco",
+            "nav": "Qué publicó L’Eco",
+            "paragraphs": [
+              "Sobre la propuesta de octubre, L’Eco de Sitges informó de que el aspecto de las playas no cambiaría mucho en los próximos cinco años. Es la valoración del periódico y es anterior a la aprobación de diciembre."
+            ]
+          },
+          {
+            "label": "Nuestro análisis",
+            "title": "Qué comprobar en tu playa",
+            "nav": "Qué comprobar",
+            "paragraphs": [
+              "El plan 2022-2026, todavía publicado en la página municipal de playas, es un buen punto de partida. Cuando estén los nuevos planos, compara tres cosas en tu playa. No hemos podido confirmar si los límites actuales se mantienen igual."
+            ],
+            "bullets": [
+              "Espacio libre en la arena. Según el plan 2022-2026, las instalaciones pueden ocupar como máximo la mitad de una playa urbana, medida con marea alta, y el 10% de una playa natural.",
+              "Acceso al agua. El mismo plan exige un paso libre de al menos tres metros de ancho en cada acceso público.",
+              "Servicios. Mira si hay aseos, duchas, pasarelas y puntos de baño asistido, y dónde están."
+            ]
+          },
+          {
+            "label": "Próximos pasos",
+            "title": "Nuestra pregunta al Ayuntamiento",
+            "nav": "Nuestra pregunta",
+            "paragraphs": [
+              "¿Publicará el Ayuntamiento de Sitges la memoria, los planos y las fichas de actividades de la versión aprobada el 21 de diciembre, e indicará qué ha cambiado, si es que ha cambiado algo, respecto a la versión expuesta en octubre?",
+              "Actualizaremos este artículo cuando los documentos estén disponibles."
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" font-family="'Nunito Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif" role="img">
+<rect fill="#fbf8f2"/>
+<circle cx="1010" cy="250" r="110" fill="#f6c453"/>
+<rect x="0" y="900" width="1254" height="354" fill="#2f74b5"/>
+<path d="M0 900 Q160 870 320 900 T640 900 T960 900 T1280 900 V940 H0Z" fill="#9cc3e6"/>
+<rect x="0" y="860" width="1254" height="50" fill="#f1e3c6"/>
+
+<rect x="150" y="300" width="360" height="560" rx="10" fill="#ffffff" stroke="#172b41" stroke-width="8"/>
+<rect x="150" y="300" width="360" height="70" fill="#c2410c"/>
+<g fill="#9cc3e6" stroke="#172b41" stroke-width="5">
+<rect x="190" y="410" width="70" height="70" rx="6"/><rect x="295" y="410" width="70" height="70" rx="6"/><rect x="400" y="410" width="70" height="70" rx="6"/>
+<rect x="190" y="520" width="70" height="70" rx="6"/><rect x="295" y="520" width="70" height="70" rx="6"/><rect x="400" y="520" width="70" height="70" rx="6"/>
+<rect x="190" y="630" width="70" height="70" rx="6"/><rect x="295" y="630" width="70" height="70" rx="6"/><rect x="400" y="630" width="70" height="70" rx="6"/></g>
+<rect x="285" y="750" width="90" height="110" rx="8" fill="#172b41"/>
+
+<rect x="560" y="560" width="220" height="300" rx="8" fill="#fff" stroke="#172b41" stroke-width="8"/>
+<path d="M545 575 L670 470 L795 575Z" fill="#7c3aed" stroke="#172b41" stroke-width="8" stroke-linejoin="round"/>
+<rect x="600" y="620" width="60" height="60" rx="6" fill="#9cc3e6" stroke="#172b41" stroke-width="5"/><rect x="680" y="620" width="60" height="60" rx="6" fill="#9cc3e6" stroke="#172b41" stroke-width="5"/>
+<rect x="635" y="760" width="70" height="100" rx="6" fill="#172b41"/>
+
+<rect x="860" y="600" width="250" height="260" rx="28" fill="#0e7490" stroke="#172b41" stroke-width="8"/>
+<path d="M930 600 V555 Q930 530 955 530 H1015 Q1040 530 1040 555 V600" fill="none" stroke="#172b41" stroke-width="10"/>
+<line x1="920" y1="620" x2="920" y2="840" stroke="#0b5566" stroke-width="10"/><line x1="1050" y1="620" x2="1050" y2="840" stroke="#0b5566" stroke-width="10"/>
+<circle cx="900" cy="875" r="16" fill="#172b41"/><circle cx="1070" cy="875" r="16" fill="#172b41"/>
+
+<line x1="1100" y1="640" x2="1150" y2="520" stroke="#172b41" stroke-width="5"/>
+<g transform="rotate(-14 1120 440)"><path d="M1030 380 H1210 Q1225 380 1225 395 V485 Q1225 500 1210 500 H1030 L990 440Z" fill="#f6c453" stroke="#172b41" stroke-width="7"/>
+<circle cx="1022" cy="440" r="9" fill="#fbf8f2" stroke="#172b41" stroke-width="4"/>
+<text x="1120" y="462" text-anchor="middle" font-size="64" font-weight="900" fill="#172b41">+€</text></g>
+<text x="150" y="190" font-size="92" font-weight="900" fill="#172b41">2027</text>
+</svg>
